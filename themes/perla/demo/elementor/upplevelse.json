@@ -1,0 +1,138 @@
+{
+ "version": "0.4",
+ "title": "Perla – Upplevelsesida (paket, datum, förfrågan)",
+ "type": "page",
+ "content": [
+  {
+   "id": "5c882b1",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "9df1547",
+     "elType": "widget",
+     "widgetType": "perla-packages",
+     "settings": {
+      "title": "Paket",
+      "columns": 4
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "6030a18",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "34c3b7c",
+     "elType": "widget",
+     "widgetType": "perla-events",
+     "settings": {
+      "title": "Kommande datum",
+      "empty": "Nya datum kommer snart – följ oss på Instagram."
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "2025e06",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FBF7F4"
+   },
+   "elements": [
+    {
+     "id": "beaae40",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Skicka förfrågan",
+      "header_size": "h2"
+     },
+     "elements": []
+    },
+    {
+     "id": "31e26ba",
+     "elType": "widget",
+     "widgetType": "perla-inquiry",
+     "settings": {
+      "form": "event"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "69736bb",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1e840b6",
+     "elType": "widget",
+     "widgetType": "perla-experiences",
+     "settings": {
+      "title": "Fler aktiviteter & event",
+      "featured": "yes",
+      "limit": 3,
+      "layout": "grid",
+      "columns": 3
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": []
+}

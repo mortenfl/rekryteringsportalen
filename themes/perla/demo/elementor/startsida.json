@@ -1,0 +1,435 @@
+{
+ "version": "0.4",
+ "title": "Perla – Startsida",
+ "type": "page",
+ "content": [
+  {
+   "id": "3031d02",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    },
+    "min_height": {
+     "unit": "vh",
+     "size": 80
+    },
+    "justify_content": "flex-end",
+    "background_background": "classic",
+    "background_image": {
+     "url": "https://www.perlasthlm.se/wp-content/uploads/2026/05/Perla-skapa-dina-egna-smycken.png",
+     "id": ""
+    },
+    "background_size": "cover",
+    "background_position": "center center",
+    "background_overlay_background": "classic",
+    "background_overlay_color": "#3A2428",
+    "background_overlay_opacity": {
+     "unit": "px",
+     "size": 0.4
+    }
+   },
+   "elements": [
+    {
+     "id": "a5cd687",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Smyckescafé på Östermalm",
+      "header_size": "p",
+      "title_color": "#FFFFFF"
+     },
+     "elements": []
+    },
+    {
+     "id": "4d3c1a6",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Skapa dina egna smycken",
+      "header_size": "h1",
+      "title_color": "#FFFFFF"
+     },
+     "elements": []
+    },
+    {
+     "id": "ca264e1",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "Kom förbi eller boka bord",
+      "header_size": "p",
+      "title_color": "#FFFFFF"
+     },
+     "elements": []
+    },
+    {
+     "id": "18b8ffa",
+     "elType": "widget",
+     "widgetType": "perla-booking",
+     "settings": {
+      "display": "button",
+      "label": "Boka bord",
+      "size": "large"
+     },
+     "elements": []
+    },
+    {
+     "id": "25165e6",
+     "elType": "widget",
+     "widgetType": "perla-opening-hours",
+     "settings": {
+      "display": "status"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "1332a1b",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    },
+    "align_items": "center",
+    "background_background": "classic",
+    "background_color": "#FBF7F4"
+   },
+   "elements": [
+    {
+     "id": "bb3b93f",
+     "elType": "widget",
+     "widgetType": "heading",
+     "settings": {
+      "title": "🎄 Starta julmyset redan nu 🎄",
+      "header_size": "h2",
+      "align": "center"
+     },
+     "elements": []
+    },
+    {
+     "id": "1db208e",
+     "elType": "widget",
+     "widgetType": "text-editor",
+     "settings": {
+      "editor": "<p style=\"text-align:center\">Ta med en vän, familjen eller någon du håller kär och njut av en kreativ och mysig stund tillsammans. Kanske blir det årets finaste julklapp – eller ett nytt favoritsmycke till dig själv? 💕</p>"
+     },
+     "elements": []
+    },
+    {
+     "id": "6deceb9",
+     "elType": "widget",
+     "widgetType": "perla-booking",
+     "settings": {
+      "display": "button",
+      "label": "Boka bord här"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "3f62f84",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "1e43bb6",
+     "elType": "widget",
+     "widgetType": "perla-highlights",
+     "settings": {
+      "from_theme": "",
+      "layout": "grid",
+      "columns": 3,
+      "cards": [
+       {
+        "_id": "2c0146b",
+        "card_title": "Presentkort",
+        "text": "Letar du efter en gåva som verkligen sticker ut och erbjuder en minnesvärd upplevelse? Ett presentkort från Perla, där du kan designa och skapa egna smycken, är ett perfekt val!",
+        "label": "Köp presentkort",
+        "link": {
+         "url": "/product-category/presenkort/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2025/11/Perla-Presentkort-scaled.jpg",
+         "id": ""
+        }
+       },
+       {
+        "_id": "de06ceb",
+        "card_title": "Möhippa på Perla",
+        "text": "Ska ni fira en kommande brud? Vad kan då passa bättre än att fira hos oss på Perla där du och dina vänner får designa och skapa era egna smycken?",
+        "label": "Läs mer",
+        "link": {
+         "url": "/mohippa/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2026/07/mohippa-perla.jpg",
+         "id": ""
+        }
+       },
+       {
+        "_id": "d61aa93",
+        "card_title": "Födelsedag på Perla",
+        "text": "Fira din födelsedag på Perla. Vi ser till att ni får en oförglömlig upplevelse där ni skapar egna smycken i en härlig och avslappnad miljö.",
+        "label": "Läs mer",
+        "link": {
+         "url": "/fodelsedag/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2025/11/Perla-Fodelsedag-mobile-scaled.jpg",
+         "id": ""
+        }
+       },
+       {
+        "_id": "23c4171",
+        "card_title": "Skapa smycken hemma",
+        "text": "Skapa ett elegant pärlarmband hemma med vårt smyckeskit, ett komplett kit som gör det enkelt och roligt att designa ditt eget armband.",
+        "label": "Köp smyckskit",
+        "link": {
+         "url": "/product/smyckeskit-armband/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2026/02/Perla-smyckeskit-armband.png",
+         "id": ""
+        }
+       },
+       {
+        "_id": "7b382e4",
+        "card_title": "Företagsevent på Perla",
+        "text": "På Perla får teamet chansen att skapa egna smycken i en avslappnad och inspirerande miljö. Det är en unik teambuilding-aktivitet.",
+        "label": "Läs mer",
+        "link": {
+         "url": "/foretagsevent/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2026/06/perla-stockholm-bokning.png",
+         "id": ""
+        }
+       },
+       {
+        "_id": "2e71efb",
+        "card_title": "Nu har vi KKNEKKI på Perla",
+        "text": "Nu har vi KKNEKKI på Perla Stockholm! En ny favorit har flyttat in hos oss. Just nu kan du köpa 3 stk för 90 kr.",
+        "label": "Upptäck KKNEKKI",
+        "link": {
+         "url": "/product-category/haraccessoarer/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2026/08/kknekki_perlastockholm.jpg",
+         "id": ""
+        }
+       },
+       {
+        "_id": "d95a944",
+        "card_title": "Smyckeskrin i vår webbutik",
+        "text": "Förvara dina favoritsmycken med stil i våra fina smyckeskrin.",
+        "label": "Upptäck våra smyckeskrin",
+        "link": {
+         "url": "/product-category/smyckeskrin/"
+        },
+        "image": {
+         "url": "https://www.perlasthlm.se/wp-content/uploads/2026/08/smyckeskrin2.jpg",
+         "id": ""
+        }
+       }
+      ]
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "1fac61e",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FBF7F4"
+   },
+   "elements": [
+    {
+     "id": "724c60b",
+     "elType": "widget",
+     "widgetType": "perla-steps",
+     "settings": {
+      "title": "Så här fungerar det",
+      "columns": 4
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "7131a32",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "cb19b42",
+     "elType": "widget",
+     "widgetType": "perla-price-list",
+     "settings": {
+      "title": "Priser",
+      "cat": [
+       "smycken"
+      ],
+      "layout": "columns"
+     },
+     "elements": []
+    },
+    {
+     "id": "1963c53",
+     "elType": "widget",
+     "widgetType": "perla-booking",
+     "settings": {
+      "display": "button"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "442f7d5",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "17d9af6",
+     "elType": "widget",
+     "widgetType": "perla-reviews",
+     "settings": {
+      "title": "Det här säger våra gäster",
+      "layout": "carousel"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "d699648",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    },
+    "background_background": "classic",
+    "background_color": "#FBF7F4"
+   },
+   "elements": [
+    {
+     "id": "9447ab2",
+     "elType": "widget",
+     "widgetType": "perla-contact",
+     "settings": {
+      "display": "visit",
+      "title": "Välkommen till Perla"
+     },
+     "elements": []
+    }
+   ]
+  },
+  {
+   "id": "3c4f438",
+   "elType": "container",
+   "isInner": false,
+   "settings": {
+    "content_width": "boxed",
+    "flex_direction": "column",
+    "padding": {
+     "unit": "rem",
+     "top": "4",
+     "right": "1",
+     "bottom": "4",
+     "left": "1",
+     "isLinked": false
+    }
+   },
+   "elements": [
+    {
+     "id": "49dbcd4",
+     "elType": "widget",
+     "widgetType": "perla-instagram",
+     "settings": {
+      "title": "Följ oss på Instagram"
+     },
+     "elements": []
+    }
+   ]
+  }
+ ],
+ "page_settings": {
+  "template": "templates/template-full-width.php"
+ }
+}

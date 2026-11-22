@@ -74,7 +74,7 @@ function perla_attachment_for_url( $url ) {
 					'meta_value'     => $url, // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_meta_value
 				)
 			);
-			$id = $found ? (int) $found[0] : 0;
+			$id    = $found ? (int) $found[0] : 0;
 		}
 	}
 	$cache[ $url ] = (int) $id;

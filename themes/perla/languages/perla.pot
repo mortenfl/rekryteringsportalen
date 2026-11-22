@@ -1,0 +1,2596 @@
+# Copyright (C) 2026 Perla Stockholm
+# This file is distributed under the GNU General Public License v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Perla 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/perla\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-22T21:52:18+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: perla\n"
+
+#. Theme Name of the theme
+#: style.css:2
+#: inc/elementor/loader.php:51
+#: inc/elementor/loader.php:79
+#: inc/post-types.php:138
+#: inc/post-types.php:139
+msgid "Perla"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css:3
+msgid "https://www.perlasthlm.se/"
+msgstr ""
+
+#. Description of the theme
+#: style.css:5
+msgid "Ljust och elegant tema i rosa guld och vitt för Perla Stockholm – smyckescaféet där du skapar dina egna smycken. Byggt för Elementor med fallback-mallar, bokning, förfrågningar, prislistor, cafémeny, öppettider och Theme Adjustments."
+msgstr ""
+
+#. Author of the theme
+#: style.css:4
+msgid "Perla Stockholm"
+msgstr ""
+
+#: 404.php:13
+#: inc/template-tags.php:111
+msgid "Sidan hittades inte"
+msgstr ""
+
+#: 404.php:15
+msgid "Sidan du letar efter finns inte längre eller har flyttat. Kanske hittar du det du söker här:"
+msgstr ""
+
+#: 404.php:18
+msgid "Till startsidan"
+msgstr ""
+
+#. translators: %d: number of comments
+#: comments.php:19
+#, php-format
+msgid "%d kommentar"
+msgid_plural "%d kommentarer"
+msgstr[0] ""
+msgstr[1] ""
+
+#: header.php:19
+msgid "Hoppa till innehållet"
+msgstr ""
+
+#: inc/admin/dashboard.php:15
+msgid "Perla – översikt"
+msgstr ""
+
+#: inc/admin/dashboard.php:37
+msgid "Nya förfrågningar"
+msgstr ""
+
+#: inc/admin/dashboard.php:48
+msgid "Alla förfrågningar"
+msgstr ""
+
+#: inc/admin/dashboard.php:50
+msgid "Inga obesvarade förfrågningar."
+msgstr ""
+
+#: inc/admin/dashboard.php:54
+msgid "Kommande workshops och kurser"
+msgstr ""
+
+#. translators: %d: seats left
+#: inc/admin/dashboard.php:67
+#: inc/components.php:430
+#, php-format
+msgid "%d plats kvar"
+msgid_plural "%d platser kvar"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/admin/dashboard.php:73
+msgid "Inga inlagda datum."
+msgstr ""
+
+#: inc/admin/dashboard.php:73
+#: inc/post-types.php:27
+msgid "Lägg till"
+msgstr ""
+
+#: inc/admin/dashboard.php:77
+msgid "Avvikande öppettider (14 dagar)"
+msgstr ""
+
+#: inc/admin/dashboard.php:86
+msgid "Inga – ordinarie öppettider gäller."
+msgstr ""
+
+#: inc/admin/dashboard.php:88
+msgid "Ändra öppettider"
+msgstr ""
+
+#: inc/admin/getting-started.php:22
+msgid "Logotyp vald"
+msgstr ""
+
+#: inc/admin/getting-started.php:23
+msgid "Öppettider och avvikande dagar"
+msgstr ""
+
+#: inc/admin/getting-started.php:24
+msgid "Bokning inställd (resOS)"
+msgstr ""
+
+#: inc/admin/getting-started.php:25
+msgid "Adress, e-post och sociala medier"
+msgstr ""
+
+#: inc/admin/getting-started.php:26
+#: inc/elementor/widgets/class-perla-widget-price-list.php:42
+#: inc/post-types.php:62
+msgid "Prislista"
+msgstr ""
+
+#: inc/admin/getting-started.php:27
+#: inc/elementor/widgets/class-perla-widget-menu.php:42
+#: inc/post-types.php:72
+msgid "Cafémeny"
+msgstr ""
+
+#: inc/admin/getting-started.php:28
+#: inc/elementor/widgets/class-perla-widget-faq.php:42
+#: inc/post-types.php:102
+msgid "FAQ"
+msgstr ""
+
+#: inc/admin/getting-started.php:29
+msgid "Huvudmeny och sidfotsmeny"
+msgstr ""
+
+#: inc/admin/getting-started.php:30
+msgid "Statisk startsida vald"
+msgstr ""
+
+#: inc/admin/getting-started.php:31
+msgid "Presentkort i webbshopen"
+msgstr ""
+
+#: inc/admin/getting-started.php:32
+msgid "Bilder i galleriet (Gallerikategorier)"
+msgstr ""
+
+#: inc/admin/getting-started.php:33
+msgid "Recensioner (valfritt)"
+msgstr ""
+
+#: inc/admin/getting-started.php:47
+msgid "Kom igång med Perla"
+msgstr ""
+
+#: inc/admin/getting-started.php:48
+msgid "Temat är byggt för Perla Stockholm. Bocka av listan nedan – det mesta ändras i Theme Adjustments utan att du behöver öppna Elementor."
+msgstr ""
+
+#: inc/admin/getting-started.php:51
+msgid "Importen är klar:"
+msgstr ""
+
+#: inc/admin/getting-started.php:58
+msgid "Checklista"
+msgstr ""
+
+#: inc/admin/getting-started.php:63
+msgid "Klart"
+msgstr ""
+
+#: inc/admin/getting-started.php:63
+msgid "Att göra"
+msgstr ""
+
+#: inc/admin/getting-started.php:65
+msgid "Ändra"
+msgstr ""
+
+#: inc/admin/getting-started.php:65
+msgid "Ordna"
+msgstr ""
+
+#: inc/admin/getting-started.php:71
+msgid "Importera innehåll från perlasthlm.se"
+msgstr ""
+
+#: inc/admin/getting-started.php:72
+msgid "Skapar prislista, cafémeny, FAQ, workshopdatum, menyer och de sidor som saknas. Befintliga sidor ändras inte om du inte väljer det."
+msgstr ""
+
+#: inc/admin/getting-started.php:77
+msgid "Alternativ"
+msgstr ""
+
+#: inc/admin/getting-started.php:78
+msgid "Prislista, cafémeny, FAQ och workshops"
+msgstr ""
+
+#: inc/admin/getting-started.php:79
+msgid "Sidor och nyheter som saknas"
+msgstr ""
+
+#: inc/admin/getting-started.php:80
+msgid "Ersätt innehållet i befintliga sidor (Elementor-sidor byts till blockinnehåll)"
+msgstr ""
+
+#: inc/admin/getting-started.php:81
+msgid "Menyer (om inga menyer är valda)"
+msgstr ""
+
+#: inc/admin/getting-started.php:82
+msgid "Ställ in startsida och nyhetssida"
+msgstr ""
+
+#: inc/admin/getting-started.php:83
+msgid "Ladda ned bilder från perlasthlm.se till mediebiblioteket (behövs på en ny installation)"
+msgstr ""
+
+#: inc/admin/getting-started.php:84
+msgid "Webbshopens produkter (kräver WooCommerce)"
+msgstr ""
+
+#: inc/admin/getting-started.php:85
+msgid "Spara kontaktuppgifter och öppettider som egna inställningar"
+msgstr ""
+
+#: inc/admin/getting-started.php:87
+#: inc/customizer/export-import.php:137
+#: inc/customizer/export-import.php:143
+msgid "Importera"
+msgstr ""
+
+#: inc/admin/getting-started.php:90
+msgid "Genvägar"
+msgstr ""
+
+#: inc/admin/getting-started.php:92
+msgid "Theme Adjustments (färger, typsnitt, header, öppettider, bokning)"
+msgstr ""
+
+#: inc/admin/getting-started.php:93
+#: inc/booking/inquiries.php:20
+#: inc/booking/inquiries.php:639
+msgid "Förfrågningar"
+msgstr ""
+
+#: inc/admin/getting-started.php:94
+msgid "Exportera eller importera inställningar"
+msgstr ""
+
+#: inc/admin/getting-started.php:95
+msgid "Shortcodes: [perla_price_list], [perla_menu], [perla_faq], [perla_experiences], [perla_packages], [perla_events], [perla_opening_hours], [perla_visit], [perla_booking], [perla_inquiry form=\"event|course|contact|booking\"], [perla_gift_cards], [perla_gallery], [perla_reviews], [perla_newsletter]."
+msgstr ""
+
+#: inc/admin/getting-started.php:106
+#: inc/customizer/export-import.php:161
+#: inc/customizer/export-import.php:183
+#: inc/customizer/export-import.php:217
+msgid "Du har inte behörighet."
+msgstr ""
+
+#: inc/assets.php:52
+#: template-parts/header/site-header.php:29
+msgid "Öppna menyn"
+msgstr ""
+
+#: inc/assets.php:53
+msgid "Stäng menyn"
+msgstr ""
+
+#: inc/assets.php:54
+msgid "Kopierat!"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:40
+msgid "resOS (nuvarande)"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:41
+msgid "Extern bokningslänk (Bokadirekt, SimplyBook.me …)"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:42
+msgid "Egen inbäddningskod"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:43
+msgid "Bokningsplugin på sidan Boka bord (Amelia, Bookly …)"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:44
+msgid "Temats förfrågningsformulär"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:145
+msgid "(öppnas i ny flik)"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:181
+msgid "Välj tid i bokningen nedan."
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:207
+msgid "Boka bord på Perla"
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:224
+msgid "Kontakta oss så hjälper vi dig att boka."
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:245
+msgid "Bokningen visas från en extern tjänst. När du visar den kan tjänsten sätta cookies."
+msgstr ""
+
+#: inc/booking/class-perla-booking.php:246
+msgid "Visa bokningen här"
+msgstr ""
+
+#: inc/booking/inquiries.php:20
+#: inc/booking/inquiries.php:591
+msgid "Förfrågan"
+msgstr ""
+
+#: inc/booking/inquiries.php:43
+#: inc/customizer/class-perla-customizer.php:211
+msgid "Namn"
+msgstr ""
+
+#: inc/booking/inquiries.php:49
+#: inc/booking/inquiries.php:593
+#: inc/customizer/class-perla-customizer.php:223
+#: inc/elementor/dynamic-tags/class-perla-tag-email.php:27
+msgid "E-post"
+msgstr ""
+
+#: inc/booking/inquiries.php:55
+msgid "Mobil"
+msgstr ""
+
+#: inc/booking/inquiries.php:61
+msgid "Meddelande"
+msgstr ""
+
+#: inc/booking/inquiries.php:66
+#: inc/booking/inquiries.php:592
+msgid "Önskat datum"
+msgstr ""
+
+#: inc/booking/inquiries.php:81
+#: inc/booking/inquiries.php:166
+msgid "Antal personer"
+msgstr ""
+
+#. translators: %s: age, e.g. "från 10 år"
+#: inc/booking/inquiries.php:91
+#, php-format
+msgid "Ålder på den som fyller år (%s)"
+msgstr ""
+
+#: inc/booking/inquiries.php:102
+#: inc/elementor/widgets/class-perla-widget-packages.php:42
+msgid "Paket"
+msgstr ""
+
+#: inc/booking/inquiries.php:115
+msgid "Förbeställ fika (valfritt)"
+msgstr ""
+
+#: inc/booking/inquiries.php:127
+msgid "Deltagarens namn"
+msgstr ""
+
+#: inc/booking/inquiries.php:132
+#: inc/components.php:1003
+#: inc/meta-boxes.php:70
+msgid "Ålder"
+msgstr ""
+
+#: inc/booking/inquiries.php:138
+msgid "Vårdnadshavares namn"
+msgstr ""
+
+#: inc/booking/inquiries.php:145
+msgid "Välj tid"
+msgstr ""
+
+#: inc/booking/inquiries.php:162
+msgid "Ungefärlig tid"
+msgstr ""
+
+#: inc/booking/inquiries.php:212
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:71
+#: inc/shortcodes.php:43
+msgid "Skicka"
+msgstr ""
+
+#: inc/booking/inquiries.php:243
+msgid "Formuläret kunde inte skickas:"
+msgstr ""
+
+#: inc/booking/inquiries.php:260
+msgid "Lämna tomt"
+msgstr ""
+
+#. translators: %s: link to the privacy policy
+#: inc/booking/inquiries.php:276
+#, php-format
+msgid "Jag godkänner att Perla sparar mina uppgifter för att kunna svara på förfrågan enligt %s."
+msgstr ""
+
+#: inc/booking/inquiries.php:277
+msgid "integritetspolicyn"
+msgstr ""
+
+#: inc/booking/inquiries.php:285
+msgid "* obligatoriskt"
+msgstr ""
+
+#: inc/booking/inquiries.php:371
+msgid "Ange en giltig e-postadress."
+msgstr ""
+
+#. translators: 1: min, 2: max
+#: inc/booking/inquiries.php:388
+#, php-format
+msgid "Ange ett antal mellan %1$d och %2$d."
+msgstr ""
+
+#: inc/booking/inquiries.php:394
+msgid "Välj ett datum från och med idag."
+msgstr ""
+
+#. translators: %s: field label
+#: inc/booking/inquiries.php:402
+#, php-format
+msgid "Fyll i %s."
+msgstr ""
+
+#: inc/booking/inquiries.php:408
+msgid "Du behöver godkänna att vi sparar dina uppgifter."
+msgstr ""
+
+#: inc/booking/inquiries.php:413
+msgid "Sidan har varit öppen för länge. Ladda om sidan och skicka igen."
+msgstr ""
+
+#: inc/booking/inquiries.php:421
+msgid "Du har skickat många förfrågningar på kort tid. Vänta en stund eller mejla oss direkt."
+msgstr ""
+
+#: inc/booking/inquiries.php:479
+#: inc/elementor/widgets/class-perla-widget-contact.php:49
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:52
+msgid "Kontakt"
+msgstr ""
+
+#. translators: %s: topic
+#: inc/booking/inquiries.php:512
+#, php-format
+msgid "Ny förfrågan: %s"
+msgstr ""
+
+#: inc/booking/inquiries.php:518
+msgid "Visa i admin:"
+msgstr ""
+
+#: inc/booking/inquiries.php:543
+msgid "Uppgifter"
+msgstr ""
+
+#: inc/booking/inquiries.php:553
+#: inc/booking/inquiries.php:613
+msgid "Hanterad"
+msgstr ""
+
+#: inc/booking/inquiries.php:556
+msgid "Svara via e-post"
+msgstr ""
+
+#: inc/booking/inquiries.php:594
+msgid "Status"
+msgstr ""
+
+#: inc/booking/inquiries.php:595
+msgid "Inkom"
+msgstr ""
+
+#: inc/booking/inquiries.php:613
+msgid "Ny"
+msgstr ""
+
+#: inc/booking/inquiries.php:626
+#: inc/booking/inquiries.php:662
+msgid "Perla – förfrågningar"
+msgstr ""
+
+#: inc/components.php:110
+msgid "Lägg till priser under Perla → Prislista."
+msgstr ""
+
+#: inc/components.php:148
+msgid "Lägg till menyrader under Perla → Cafémeny."
+msgstr ""
+
+#: inc/components.php:246
+#: inc/elementor/dynamic-tags/class-perla-tag-experience-price.php:35
+msgid "Från"
+msgstr ""
+
+#. translators: %d: minimum group size
+#: inc/components.php:261
+#, php-format
+msgid "Från %d personer"
+msgstr ""
+
+#: inc/components.php:278
+#: inc/elementor/widgets/class-perla-widget-highlights.php:81
+#: inc/meta-boxes.php:96
+#: template-parts/content/card.php:18
+msgid "Läs mer"
+msgstr ""
+
+#: inc/components.php:312
+#: inc/defaults.php:29
+#: inc/elementor/widgets/class-perla-widget-experiences.php:42
+msgid "Upplevelser"
+msgstr ""
+
+#: inc/components.php:328
+msgid "karusell"
+msgstr ""
+
+#: inc/components.php:334
+#: inc/template-tags.php:212
+msgid "Föregående"
+msgstr ""
+
+#: inc/components.php:335
+#: inc/template-tags.php:213
+msgid "Nästa"
+msgstr ""
+
+#: inc/components.php:373
+#: inc/helpers.php:140
+msgid "kr"
+msgstr ""
+
+#. translators: %d: seats left
+#: inc/components.php:430
+msgid "Fullbokat"
+msgstr ""
+
+#: inc/components.php:433
+msgid "Boka plats"
+msgstr ""
+
+#. translators: %d: rating
+#: inc/components.php:450
+#, php-format
+msgid "%d av 5 stjärnor"
+msgstr ""
+
+#: inc/components.php:493
+#: inc/defaults.php:33
+#: inc/elementor/widgets/class-perla-widget-reviews.php:42
+#: inc/post-types.php:92
+msgid "Recensioner"
+msgstr ""
+
+#: inc/components.php:549
+msgid "Filtrera galleriet"
+msgstr ""
+
+#: inc/components.php:549
+msgid "Alla"
+msgstr ""
+
+#: inc/components.php:572
+msgid "Visa större bild"
+msgstr ""
+
+#: inc/components.php:575
+#: inc/defaults.php:32
+#: inc/elementor/widgets/class-perla-widget-gallery.php:49
+#: inc/post-types.php:125
+msgid "Galleri"
+msgstr ""
+
+#: inc/components.php:673
+#: inc/components.php:820
+#: inc/customizer/class-perla-customizer.php:44
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:42
+msgid "Öppettider"
+msgstr ""
+
+#: inc/components.php:675
+msgid "(idag)"
+msgstr ""
+
+#: inc/components.php:681
+msgid "Avvikande öppettider"
+msgstr ""
+
+#: inc/components.php:709
+msgid "(öppnar karta i ny flik)"
+msgstr ""
+
+#. translators: %s: social network
+#: inc/components.php:765
+#, php-format
+msgid "Perla på %s (öppnas i ny flik)"
+msgstr ""
+
+#: inc/components.php:781
+msgid "Karta som visar var Perla ligger"
+msgstr ""
+
+#: inc/components.php:788
+msgid "Kartan visas från Google Maps, som kan sätta cookies."
+msgstr ""
+
+#: inc/components.php:789
+#: inc/elementor/widgets/class-perla-widget-contact.php:64
+msgid "Visa karta"
+msgstr ""
+
+#: inc/components.php:790
+msgid "Öppna i Google Maps"
+msgstr ""
+
+#. translators: %s: street address
+#: inc/components.php:814
+#, php-format
+msgid "Du hittar vårt smyckescafé på %s"
+msgstr ""
+
+#: inc/components.php:842
+msgid "Presentkort köper du i vår butik på Grevgatan 27."
+msgstr ""
+
+#: inc/components.php:861
+msgid "Köp"
+msgstr ""
+
+#: inc/components.php:877
+#: inc/shortcodes.php:171
+msgid "Prenumerera på vårt nyhetsbrev"
+msgstr ""
+
+#: inc/components.php:878
+#: inc/shortcodes.php:172
+msgid "Få nyheter om workshops, kurser och event först."
+msgstr ""
+
+#: inc/components.php:890
+msgid "Prenumerera"
+msgstr ""
+
+#: inc/components.php:909
+#: inc/elementor/widgets/class-perla-widget-instagram.php:46
+#: inc/shortcodes.php:182
+msgid "Följ oss på Instagram"
+msgstr ""
+
+#: inc/components.php:973
+msgid "Utvalt"
+msgstr ""
+
+#: inc/components.php:986
+#: inc/elementor/dynamic-tags/class-perla-tag-price.php:47
+#: inc/meta-boxes.php:110
+#: inc/post-types.php:62
+msgid "Pris"
+msgstr ""
+
+#: inc/components.php:986
+msgid "från"
+msgstr ""
+
+#: inc/components.php:989
+msgid "Tid"
+msgstr ""
+
+#. translators: 1: min, 2: max
+#: inc/components.php:994
+#, php-format
+msgid "%1$d–%2$d personer"
+msgstr ""
+
+#. translators: %d: min
+#: inc/components.php:997
+#, php-format
+msgid "Minst %d personer"
+msgstr ""
+
+#. translators: %d: max
+#: inc/components.php:999
+#, php-format
+msgid "Upp till %d personer"
+msgstr ""
+
+#: inc/components.php:1000
+msgid "Grupp"
+msgstr ""
+
+#: inc/components.php:1005
+msgid "Plats"
+msgstr ""
+
+#: inc/components.php:1007
+msgid "Fakta"
+msgstr ""
+
+#: inc/components.php:1013
+msgid "Det här ingår"
+msgstr ""
+
+#: inc/components.php:1021
+msgid "Skicka förfrågan"
+msgstr ""
+
+#: inc/components.php:1023
+#: inc/meta-boxes.php:95
+msgid "Boka bord"
+msgstr ""
+
+#: inc/components.php:1039
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:42
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:56
+#: inc/seo/schema.php:218
+msgid "Presentkort"
+msgstr ""
+
+#: inc/components.php:1042
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:79
+msgid "Köp presentkort"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:34
+#: inc/elementor/class-perla-widget.php:142
+msgid "Färger"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:35
+#: inc/elementor/class-perla-widget.php:171
+msgid "Typografi"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:36
+msgid "Form, knappar & avstånd"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:37
+msgid "Header"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:38
+#: inc/importer.php:520
+#: inc/setup.php:41
+#: template-parts/footer/site-footer.php:35
+msgid "Sidfot"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:40
+msgid "Företag & kontakt"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:41
+msgid "Används i sidfot, kontaktsidor, karta och i schema.org för lokal SEO."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:45
+msgid "Skriv tider som 15:00-19:00. Lämna tomt för stängt. Flera pass: 10:00-13:00, 14:00-18:00."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:47
+msgid "Bokning & förfrågningar"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:49
+msgid "Startsida"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:50
+msgid "Gäller startsidan när den inte är byggd med Elementor."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:52
+msgid "Startsida – utvalda kort"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:53
+msgid "Startsida – så funkar det"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:54
+msgid "Innehåll & webbshop"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:55
+msgid "Prestanda"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:74
+msgid "Egna färger"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:83
+msgid "Färgschema"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:84
+msgid "Väljer du ett schema fylls färgerna nedan i. Ändrar du en färg blir schemat \"Egna färger\"."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:87
+msgid "Primär (rosa guld) – ikoner, länkar, detaljer"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:88
+msgid "Primär, mörk – knappar med vit text (kontrast AA)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:89
+msgid "Accent (ljus rosa guld)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:90
+#: inc/elementor/kit-sync.php:79
+msgid "Bakgrund"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:91
+msgid "Ytor (pärlvit)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:92
+#: inc/elementor/class-perla-widget.php:147
+#: inc/elementor/class-perla-widget.php:179
+#: inc/elementor/kit-sync.php:54
+#: inc/elementor/kit-sync.php:99
+msgid "Rubriker"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:93
+#: inc/elementor/kit-sync.php:113
+msgid "Brödtext"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:94
+#: inc/elementor/kit-sync.php:81
+msgid "Dämpad text"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:95
+msgid "Kanter och linjer"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:96
+msgid "Rea / kampanj"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:97
+msgid "Metallisk rosa guld-toning på detaljer (avdelare, ikoner)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:100
+msgid "Typsnitt för rubriker"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:101
+msgid "Typsnitt för brödtext"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:102
+msgid "Basstorlek (px)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:106
+msgid "Typografisk skala"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:108
+msgid "Liten (1,2)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:109
+msgid "Mellan (1,25)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:110
+msgid "Stor (1,333)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:113
+msgid "Radavstånd"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:117
+msgid "Vikt för rubriker"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:119
+#: inc/elementor/widgets/class-perla-widget-booking.php:108
+msgid "Normal"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:120
+msgid "Medium"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:121
+msgid "Halvfet"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:124
+msgid "Versaler i rubriker"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:125
+msgid "Teckenavstånd i rubriker (em)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:128
+msgid "Hörnradie knappar (px, 999 = pill)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:129
+msgid "Hörnradie kort och bilder (px)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:130
+msgid "Hörnradie formulärfält (px)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:134
+msgid "Skuggor"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:136
+msgid "Inga"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:137
+msgid "Mjuka"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:138
+msgid "Tydliga"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:144
+msgid "Kortstil"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:146
+msgid "Skugga"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:147
+msgid "Tunn ram"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:148
+msgid "Minimal"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:149
+msgid "Text på bild"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:155
+msgid "Knappstil"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:157
+msgid "Fylld"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:158
+#: inc/elementor/widgets/class-perla-widget-booking.php:111
+msgid "Kontur"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:164
+msgid "Hover-effekt på knappar"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:166
+msgid "Mörkare"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:167
+#: inc/elementor/class-perla-widget.php:274
+msgid "Lyft"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:168
+#: inc/elementor/class-perla-widget.php:276
+msgid "Ingen"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:171
+msgid "Luft mellan sektioner (faktor)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:172
+msgid "Max bredd på innehåll (px)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:178
+#: inc/elementor/class-perla-widget.php:110
+msgid "Layout"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:180
+msgid "Logotyp vänster, meny höger"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:181
+msgid "Centrerad logotyp, meny under"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:184
+msgid "Logotyp som text (om ingen bild är vald)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:185
+msgid "Fast header när man scrollar"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:186
+msgid "Krymp headern vid scroll"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:187
+msgid "Transparent header över hero på startsidan"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:188
+msgid "Visa toppfält"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:189
+msgid "Text i toppfältet"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:190
+msgid "Visa bokningsknapp i headern"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:191
+msgid "Text på bokningsknappen"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:192
+msgid "Fast bokningsknapp längst ned på mobil"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:198
+msgid "Antal kolumner"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:206
+msgid "Visa öppettider"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:207
+msgid "Visa nyhetsbrev"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:208
+msgid "Copyright ({year} = årtal)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:212
+msgid "Bolag"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:213
+msgid "Organisationsnummer"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:214
+msgid "Gatuadress"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:215
+msgid "Postnummer"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:216
+msgid "Ort"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:217
+msgid "Stadsdel"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:218
+msgid "Latitud (för karta/SEO, valfritt)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:219
+msgid "Longitud (valfritt)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:220
+msgid "Hitta hit / kollektivtrafik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:221
+msgid "Länk till karta"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:222
+msgid "Visa inbäddad karta (laddas först efter klick/samtycke)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:224
+msgid "E-post för gruppbokning"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:225
+msgid "Telefon (lämna tomt för att dölja)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:226
+msgid "Prisnivå (för Google)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:236
+msgid "Bokningssystem"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:237
+msgid "Bokningsknappar och sidan Boka bord använder valet här."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:240
+msgid "Boknings-URL"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:241
+msgid "Öppna extern bokning i ny flik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:245
+msgid "Inbäddningskod (valfri)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:246
+msgid "För system som kräver en egen widget, t.ex. SimplyBook.me eller Bokadirekt. Används med valet \"Egen inbäddningskod\"."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:252
+msgid "När ska bokningen laddas?"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:254
+msgid "Efter klick eller samtycke (GDPR)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:255
+#: inc/elementor/widgets/class-perla-widget-booking.php:78
+msgid "Direkt"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:256
+msgid "Visa bara en knapp"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:259
+msgid "Förfrågningar skickas till"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:260
+msgid "Fika att förbeställa (en per rad)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:261
+msgid "Tackmeddelande"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:262
+msgid "Länk till integritetspolicy"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:268
+msgid "Sektioner – ordning och synlighet"
+msgstr ""
+
+#. translators: %s: section name
+#: inc/customizer/class-perla-customizer.php:275
+#, php-format
+msgid "Visa: %s"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:279
+msgid "Hero – liten rubrik ovanför"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:280
+msgid "Hero – rubrik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:281
+msgid "Hero – underrubrik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:282
+msgid "Hero – bild"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:283
+msgid "Hero – video (MP4, valfritt)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:284
+msgid "Hero – mörkläggning av bilden (%)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:285
+msgid "Hero – andra knappen, text"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:286
+msgid "Hero – andra knappen, länk"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:287
+msgid "Aktuellt – rubrik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:288
+msgid "Aktuellt – text"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:289
+msgid "Aktuellt – knapptext (öppnar bokningen)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:290
+msgid "Aktuellt – bild"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:291
+#: inc/elementor/class-perla-widget.php:100
+#: inc/elementor/widgets/class-perla-widget-highlights.php:57
+#: inc/elementor/widgets/class-perla-widget-steps.php:61
+msgid "Rubrik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:292
+msgid "Antal upplevelser"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:293
+msgid "Antal bilder i galleriet"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:294
+msgid "Antal recensioner"
+msgstr ""
+
+#. translators: %d: card number
+#: inc/customizer/class-perla-customizer.php:300
+#, php-format
+msgid "Kort %d"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:302
+msgid "rubrik (tom = dolt)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:303
+#: inc/customizer/class-perla-customizer.php:316
+msgid "text"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:304
+msgid "knapptext"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:305
+msgid "länk"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:306
+msgid "bild"
+msgstr ""
+
+#. translators: %d: step number
+#: inc/customizer/class-perla-customizer.php:312
+#, php-format
+msgid "Steg %d"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:314
+msgid "ikon"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:315
+msgid "rubrik"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:322
+#: inc/opening-hours.php:150
+#: inc/opening-hours.php:174
+msgid "Stängt"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:328
+msgid "Avvikande dagar"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:329
+msgid "En dag per rad: datum | tider eller \"stängt\" | anledning. Exempel: 2026-12-24 | stängt | Julafton eller 2026-12-31 | 12:00-15:00 | Nyårsafton."
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:332
+msgid "Kort notis under öppettiderna"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:335
+msgid "Visa brödsmulor på undersidor"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:339
+msgid "Layout för nyheter"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:341
+#: inc/elementor/widgets/class-perla-widget-experiences.php:45
+#: inc/elementor/widgets/class-perla-widget-gallery.php:53
+#: inc/elementor/widgets/class-perla-widget-highlights.php:46
+#: inc/elementor/widgets/class-perla-widget-reviews.php:46
+msgid "Rutnät"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:342
+#: inc/elementor/widgets/class-perla-widget-menu.php:46
+msgid "Lista"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:348
+msgid "Produkter per rad i webbshopen"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:357
+msgid "Stäng av WordPress emoji-skript"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:358
+msgid "Stäng av oEmbed-skript"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:359
+msgid "Förladda typsnitt"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:360
+msgid "Förladda hero-bilden på startsidan"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:361
+msgid "Spara nya bildstorlekar som WebP (mindre filer)"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:418
+#: inc/customizer/export-import.php:101
+#: inc/customizer/export-import.php:117
+msgid "Theme Adjustments"
+msgstr ""
+
+#: inc/customizer/class-perla-customizer.php:419
+msgid "Färger, typsnitt, layout, öppettider och bokning för Perla. Ändringarna syns direkt i förhandsvisningen och i Elementor-widgetarna."
+msgstr ""
+
+#: inc/customizer/class-perla-sortable-control.php:36
+msgid "Flytta sektionerna upp eller ned. Bocka i eller ur vilka som visas längre ned."
+msgstr ""
+
+#. translators: %s: section name
+#: inc/customizer/class-perla-sortable-control.php:42
+#, php-format
+msgid "Flytta upp %s"
+msgstr ""
+
+#. translators: %s: section name
+#: inc/customizer/class-perla-sortable-control.php:44
+#, php-format
+msgid "Flytta ned %s"
+msgstr ""
+
+#: inc/customizer/export-import.php:100
+msgid "Theme Adjustments – export och import"
+msgstr ""
+
+#. translators: %d: number of settings
+#: inc/customizer/export-import.php:120
+#, php-format
+msgid "%d inställning importerades."
+msgid_plural "%d inställningar importerades."
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/customizer/export-import.php:122
+msgid "Alla inställningar är återställda till standard."
+msgstr ""
+
+#: inc/customizer/export-import.php:124
+msgid "Filen kunde inte läsas. Välj en JSON-fil som exporterats från Theme Adjustments."
+msgstr ""
+
+#: inc/customizer/export-import.php:127
+msgid "Ändra färger, typsnitt, öppettider och mer i Customizern. Här kan du spara och återställa inställningarna."
+msgstr ""
+
+#: inc/customizer/export-import.php:128
+msgid "Öppna Theme Adjustments"
+msgstr ""
+
+#: inc/customizer/export-import.php:130
+msgid "Exportera"
+msgstr ""
+
+#: inc/customizer/export-import.php:134
+msgid "Ladda ned JSON"
+msgstr ""
+
+#: inc/customizer/export-import.php:141
+msgid "JSON-fil"
+msgstr ""
+
+#: inc/customizer/export-import.php:146
+msgid "Återställ"
+msgstr ""
+
+#: inc/customizer/export-import.php:147
+msgid "Återställa alla Theme Adjustments till standard?"
+msgstr ""
+
+#: inc/customizer/export-import.php:150
+msgid "Återställ till standard"
+msgstr ""
+
+#: inc/customizer/presets.php:21
+msgid "Rosa guld & vit (standard)"
+msgstr ""
+
+#: inc/customizer/presets.php:36
+msgid "Champagne"
+msgstr ""
+
+#: inc/customizer/presets.php:51
+msgid "Blush"
+msgstr ""
+
+#: inc/customizer/presets.php:66
+msgid "Pärlgrå"
+msgstr ""
+
+#: inc/customizer/presets.php:99
+msgid "Systemets serif (Georgia)"
+msgstr ""
+
+#: inc/customizer/presets.php:103
+msgid "Systemets sans-serif"
+msgstr ""
+
+#: inc/defaults.php:25
+msgid "Hero"
+msgstr ""
+
+#: inc/defaults.php:26
+msgid "Aktuellt / säsong"
+msgstr ""
+
+#: inc/defaults.php:27
+msgid "Utvalt (kort)"
+msgstr ""
+
+#: inc/defaults.php:28
+msgid "Så funkar det"
+msgstr ""
+
+#: inc/defaults.php:30
+msgid "Priser i korthet"
+msgstr ""
+
+#: inc/defaults.php:31
+msgid "Presentkort-banner"
+msgstr ""
+
+#: inc/defaults.php:34
+msgid "Öppettider & hitta hit"
+msgstr ""
+
+#: inc/defaults.php:35
+msgid "Nyhetsbrev & sociala medier"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:84
+msgid "Innehåll"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:121
+#: inc/elementor/widgets/class-perla-widget-menu.php:45
+msgid "Kolumner"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:148
+#: inc/elementor/class-perla-widget.php:188
+#: inc/elementor/kit-sync.php:59
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:60
+#: inc/elementor/widgets/class-perla-widget-highlights.php:65
+#: inc/elementor/widgets/class-perla-widget-steps.php:69
+msgid "Text"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:149
+msgid "Detaljer och ikoner"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:150
+#: inc/elementor/kit-sync.php:120
+msgid "Knappar"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:151
+msgid "Bakgrund på kort och rutor"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:152
+msgid "Linjer och ramar"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:196
+msgid "Justering av rubrik"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:200
+msgid "Vänster"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:204
+msgid "Centrerad"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:217
+msgid "Kort, ramar och avstånd"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:224
+msgid "Hörnradie"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:239
+msgid "Avstånd mellan kort"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:248
+msgid "Inre luft i kort"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:271
+msgid "Hover-effekt"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:275
+msgid "Zooma bild"
+msgstr ""
+
+#: inc/elementor/class-perla-widget.php:291
+msgid "Inget att visa ännu – lägg till innehåll under Perla i adminmenyn."
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-address.php:27
+msgid "Adress"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-booking-url.php:29
+msgid "Bokningslänk"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-experience-price.php:27
+msgid "Upplevelsens pris från"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-hours-today.php:27
+msgid "Öppettider idag"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-open-status.php:27
+msgid "Öppet nu-status"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-phone.php:27
+msgid "Telefon"
+msgstr ""
+
+#: inc/elementor/dynamic-tags/class-perla-tag-price.php:28
+msgid "Pris från prislistan"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:49
+msgid "Primär (rosa guld)"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:64
+msgid "Knappar (mörk rosa guld)"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:77
+msgid "Ljus rosa guld"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:78
+msgid "Pärlvit yta"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:80
+msgid "Kanter"
+msgstr ""
+
+#: inc/elementor/kit-sync.php:106
+msgid "Underrubriker"
+msgstr ""
+
+#: inc/elementor/loader.php:94
+msgid "Perla (lokala typsnitt)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:28
+msgid "Perla Booking"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:49
+msgid "Bokning"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:54
+msgid "Bokningssystemet väljs i Theme Adjustments → Bokning & förfrågningar (resOS är förvalt)."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:61
+#: inc/elementor/widgets/class-perla-widget-contact.php:53
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:46
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:55
+msgid "Visa"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:64
+msgid "Bokning (knapp + inbäddning)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:65
+msgid "Endast knapp"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:73
+msgid "Inbäddning laddas"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:76
+msgid "Enligt Theme Adjustments"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:77
+msgid "Efter klick/samtycke"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:79
+msgid "Ingen inbäddning"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:88
+msgid "Höjd på inbäddning (px)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:97
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:77
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:69
+msgid "Knapptext"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:105
+msgid "Knappstorlek"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:109
+msgid "Stor"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-booking.php:110
+msgid "Liten"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-contact.php:28
+msgid "Perla Contact"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-contact.php:56
+msgid "Hitta hit: adress, öppettider och karta"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-contact.php:57
+msgid "Endast kontaktuppgifter"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-contact.php:58
+msgid "Endast karta"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-contact.php:65
+msgid "Visa sociala medier"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:28
+msgid "Perla Events (workshops)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:42
+msgid "Workshops"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:47
+#: inc/elementor/widgets/class-perla-widget-faq.php:63
+#: inc/elementor/widgets/class-perla-widget-instagram.php:58
+#: inc/elementor/widgets/class-perla-widget-reviews.php:53
+msgid "Antal"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:55
+msgid "Endast för sidan (slug, valfritt)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:63
+msgid "Text när inga datum finns"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-events.php:65
+msgid "Nya datum kommer snart – följ oss på Instagram."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-experiences.php:28
+msgid "Perla Experiences"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-experiences.php:46
+#: inc/elementor/widgets/class-perla-widget-gallery.php:54
+#: inc/elementor/widgets/class-perla-widget-highlights.php:47
+#: inc/elementor/widgets/class-perla-widget-reviews.php:45
+msgid "Karusell"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-experiences.php:53
+msgid "Ingress"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-experiences.php:57
+msgid "Endast utvalda"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-experiences.php:61
+msgid "Antal (-1 = alla)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-faq.php:28
+msgid "Perla FAQ"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-faq.php:53
+#: inc/elementor/widgets/class-perla-widget-gallery.php:79
+#: inc/elementor/widgets/class-perla-widget-menu.php:59
+#: inc/elementor/widgets/class-perla-widget-price-list.php:60
+msgid "Kategorier (tomt = alla)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-faq.php:68
+msgid "Öppna första frågan"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-faq.php:69
+msgid "FAQ-schema för Google"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:28
+msgid "Perla Gallery"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:52
+msgid "Masonry"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:61
+#: inc/elementor/widgets/class-perla-widget-gallery.php:90
+#: inc/elementor/widgets/class-perla-widget-instagram.php:50
+msgid "Bilder"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:64
+msgid "Från gallerikategorier"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:65
+msgid "Välj bilder"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:98
+msgid "Antal bilder"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:103
+msgid "Öppna större bild (lightbox)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gallery.php:104
+msgid "Filterknappar per kategori"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:28
+msgid "Perla Gift Card"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:49
+msgid "Banner"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:50
+msgid "Köpmodul (belopp)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:69
+#: inc/elementor/widgets/class-perla-widget-highlights.php:72
+msgid "Bild"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:86
+#: inc/elementor/widgets/class-perla-widget-highlights.php:87
+msgid "Länk"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-gift-card.php:95
+msgid "Produktkategori (slug)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-highlights.php:29
+msgid "Perla Highlights (kort)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-highlights.php:43
+#: inc/elementor/widgets/class-perla-widget-highlights.php:94
+#: inc/elementor/widgets/class-perla-widget-price-list.php:47
+msgid "Kort"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-highlights.php:51
+msgid "Använd korten från Theme Adjustments"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-highlights.php:79
+msgid "Länktext"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:28
+msgid "Perla Förfrågan"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:42
+msgid "Formulär"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:46
+msgid "Typ"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:49
+msgid "Event (paket och fika från sidans upplevelsedata)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:50
+msgid "Kursanmälan (tider från sidan)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:51
+msgid "Bordsförfrågan"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:61
+msgid "Ämne i e-post och admin (valfritt)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-inquiry.php:63
+msgid "Tomt = sidans titel."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-instagram.php:30
+msgid "Perla Instagram"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-instagram.php:44
+msgid "Instagram"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-instagram.php:52
+msgid "Tomt = bilder i gallerikategorin \"instagram\"."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-menu.php:28
+msgid "Perla Menu (café)"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-menu.php:66
+msgid "Visa allergener"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:28
+msgid "Perla Opening Hours"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:47
+msgid "Tiderna ändras i Theme Adjustments → Öppettider."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:58
+msgid "Veckoschema"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:59
+msgid "Endast \"Öppet nu\""
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:64
+msgid "Visa \"Öppet nu\""
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:65
+msgid "Visa avvikande dagar"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:66
+msgid "Slå ihop dagar med samma tider"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-opening-hours.php:67
+msgid "Visa notis"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-packages.php:28
+msgid "Perla Paket"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-packages.php:47
+msgid "Paketen redigeras i rutan \"Upplevelse – uppgifter\" när du redigerar sidan i WordPress."
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-price-list.php:28
+msgid "Perla Price List"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-price-list.php:45
+msgid "Två kolumner"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-price-list.php:46
+msgid "Tabell"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-price-list.php:67
+msgid "Visa kategorirubriker"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-reviews.php:28
+msgid "Perla Reviews"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-steps.php:29
+msgid "Perla Steps"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-steps.php:43
+#: inc/elementor/widgets/class-perla-widget-steps.php:84
+msgid "Steg"
+msgstr ""
+
+#: inc/elementor/widgets/class-perla-widget-steps.php:52
+msgid "Ikon"
+msgstr ""
+
+#: inc/front-page.php:80
+msgid "Aktiviteter & Event"
+msgstr ""
+
+#: inc/front-page.php:81
+msgid "Fira födelsedag, möhippa, babyshower eller ha ett event med företaget på Perla – En oförglömlig upplevelse fylld med kreativitet och gemenskap."
+msgstr ""
+
+#: inc/front-page.php:87
+msgid "Alla aktiviteter & event"
+msgstr ""
+
+#: inc/front-page.php:97
+msgid "Priser"
+msgstr ""
+
+#: inc/front-page.php:97
+msgid "Till alla smycken kan du fritt välja mellan mer än 80 olika småpärlor, som ingår i priset. Det är gratis att boka bord på Perla, man betalar enbart för smycken man skapar."
+msgstr ""
+
+#: inc/front-page.php:98
+msgid "Alla priser"
+msgstr ""
+
+#: inc/front-page.php:113
+msgid "Skapat hos Perla"
+msgstr ""
+
+#: inc/front-page.php:117
+msgid "Mer inspiration på Instagram"
+msgstr ""
+
+#: inc/front-page.php:125
+msgid "Det här säger våra gäster"
+msgstr ""
+
+#: inc/front-page.php:131
+msgid "Välkommen till Perla"
+msgstr ""
+
+#: inc/front-page.php:136
+msgid "Följ oss"
+msgstr ""
+
+#: inc/importer.php:71
+msgid "Hittade inget innehåll att importera."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:77
+#, php-format
+msgid "Inställningar: %d värden sparade."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:188
+#, php-format
+msgid "Prislista: %d nya priser."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:217
+#, php-format
+msgid "Cafémeny: %d nya rader."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:248
+#, php-format
+msgid "FAQ: %d nya frågor."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:292
+#, php-format
+msgid "Workshops: %d nya datum."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:331
+#, php-format
+msgid "Startsidans bilder: %d i mediebiblioteket."
+msgstr ""
+
+#. translators: 1: created, 2: updated
+#: inc/importer.php:430
+#, php-format
+msgid "Sidor: %1$d nya, %2$d uppdaterade."
+msgstr ""
+
+#: inc/importer.php:455
+msgid "Nyhet importerad:"
+msgstr ""
+
+#: inc/importer.php:464
+msgid "Produkter: WooCommerce är inte aktivt – hoppades över."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:511
+#, php-format
+msgid "Produkter: %d nya."
+msgstr ""
+
+#: inc/importer.php:519
+#: inc/setup.php:40
+#: template-parts/header/site-header.php:32
+msgid "Huvudmeny"
+msgstr ""
+
+#: inc/importer.php:521
+#: inc/setup.php:42
+msgid "Sidfot – villkor"
+msgstr ""
+
+#: inc/importer.php:539
+msgid "Meny skapad:"
+msgstr ""
+
+#: inc/importer.php:593
+msgid "Startsida och nyhetssida inställda."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:620
+#, php-format
+msgid "Omdirigeringar: %d tillagda i Redirection."
+msgstr ""
+
+#. translators: %d: count
+#: inc/importer.php:624
+#, php-format
+msgid "Omdirigeringar: %d hanteras av temat (gäller bara adresser som annars ger 404)."
+msgstr ""
+
+#: inc/meta-boxes.php:20
+msgid "Gluten"
+msgstr ""
+
+#: inc/meta-boxes.php:21
+msgid "Laktos"
+msgstr ""
+
+#: inc/meta-boxes.php:22
+msgid "Nötter"
+msgstr ""
+
+#: inc/meta-boxes.php:23
+msgid "Ägg"
+msgstr ""
+
+#: inc/meta-boxes.php:24
+msgid "Vegansk"
+msgstr ""
+
+#: inc/meta-boxes.php:36
+msgid "Upplevelse – uppgifter"
+msgstr ""
+
+#: inc/meta-boxes.php:37
+msgid "Används när sidan har mallen \"Upplevelse / event\": i faktarutan, på korten under Event och i förfrågningsformuläret."
+msgstr ""
+
+#: inc/meta-boxes.php:41
+msgid "Namn på kortet"
+msgstr ""
+
+#: inc/meta-boxes.php:45
+msgid "Kort beskrivning (kort och sökresultat)"
+msgstr ""
+
+#: inc/meta-boxes.php:49
+msgid "Pris från (kr)"
+msgstr ""
+
+#: inc/meta-boxes.php:53
+msgid "Prisenhet"
+msgstr ""
+
+#: inc/meta-boxes.php:58
+msgid "Längd"
+msgstr ""
+
+#: inc/meta-boxes.php:62
+msgid "Minsta antal personer"
+msgstr ""
+
+#: inc/meta-boxes.php:66
+msgid "Högsta antal personer"
+msgstr ""
+
+#: inc/meta-boxes.php:74
+msgid "Det här ingår (en per rad)"
+msgstr ""
+
+#: inc/meta-boxes.php:78
+msgid "Paket (ett per rad)"
+msgstr ""
+
+#: inc/meta-boxes.php:79
+msgid "Format: Namn | pris | enhet | punkt; punkt; punkt | notis. Exempel: Möhippapaket #1 | 349 | kr. per person | Armband; 4 extra pärlor; En valfri dryck | Min 10 personer per sällskap."
+msgstr ""
+
+#: inc/meta-boxes.php:83
+msgid "Fika att förbeställa i formuläret (en per rad)"
+msgstr ""
+
+#: inc/meta-boxes.php:84
+msgid "Lämna tomt för standardlistan i Theme Adjustments → Bokning. Skriv \"-\" för att dölja."
+msgstr ""
+
+#: inc/meta-boxes.php:88
+msgid "Tider att välja i anmälan (kurser, en per rad)"
+msgstr ""
+
+#: inc/meta-boxes.php:92
+msgid "Knapp på kortet och i faktarutan"
+msgstr ""
+
+#: inc/meta-boxes.php:94
+msgid "Skicka förfrågan (formulär på sidan)"
+msgstr ""
+
+#: inc/meta-boxes.php:101
+msgid "Visa bland utvalda upplevelser"
+msgstr ""
+
+#: inc/meta-boxes.php:105
+msgid "Sortering (lägst först)"
+msgstr ""
+
+#: inc/meta-boxes.php:114
+msgid "Pris (kr)"
+msgstr ""
+
+#: inc/meta-boxes.php:118
+msgid "Prefix"
+msgstr ""
+
+#: inc/meta-boxes.php:119
+msgid "T.ex. \"fr.\""
+msgstr ""
+
+#: inc/meta-boxes.php:123
+msgid "Enhet"
+msgstr ""
+
+#: inc/meta-boxes.php:124
+msgid "Tomt = kr. Exempel: \"kr. per person\""
+msgstr ""
+
+#: inc/meta-boxes.php:128
+#: inc/meta-boxes.php:141
+msgid "Beskrivning (valfri)"
+msgstr ""
+
+#: inc/meta-boxes.php:133
+#: inc/post-types.php:72
+msgid "Menyrad"
+msgstr ""
+
+#: inc/meta-boxes.php:137
+msgid "Pris (kr, valfritt)"
+msgstr ""
+
+#: inc/meta-boxes.php:145
+msgid "Allergener och kost"
+msgstr ""
+
+#: inc/meta-boxes.php:151
+msgid "Datum och bokning"
+msgstr ""
+
+#: inc/meta-boxes.php:155
+msgid "Start"
+msgstr ""
+
+#: inc/meta-boxes.php:159
+msgid "Slut"
+msgstr ""
+
+#: inc/meta-boxes.php:160
+msgid "Workshoppen döljs automatiskt när sluttiden har passerat."
+msgstr ""
+
+#: inc/meta-boxes.php:164
+msgid "Pris (kr per person)"
+msgstr ""
+
+#: inc/meta-boxes.php:168
+msgid "Platser kvar"
+msgstr ""
+
+#: inc/meta-boxes.php:169
+msgid "Tomt = visas inte. 0 = fullbokat."
+msgstr ""
+
+#: inc/meta-boxes.php:173
+msgid "Tillhör sidan (slug)"
+msgstr ""
+
+#: inc/meta-boxes.php:174
+msgid "T.ex. smyckesworkshop. Knappen leder till sidans formulär."
+msgstr ""
+
+#: inc/meta-boxes.php:178
+msgid "Egen bokningslänk (valfri)"
+msgstr ""
+
+#: inc/meta-boxes.php:183
+#: inc/post-types.php:92
+msgid "Recension"
+msgstr ""
+
+#: inc/meta-boxes.php:184
+msgid "Titeln är namnet eller initialerna som visas. Publicera bara recensioner du har lov att använda."
+msgstr ""
+
+#: inc/meta-boxes.php:188
+msgid "Betyg"
+msgstr ""
+
+#: inc/meta-boxes.php:199
+msgid "Källa"
+msgstr ""
+
+#: inc/meta-boxes.php:204
+msgid "Annan"
+msgstr ""
+
+#: inc/opening-hours.php:19
+msgid "Måndag"
+msgstr ""
+
+#: inc/opening-hours.php:20
+msgid "Tisdag"
+msgstr ""
+
+#: inc/opening-hours.php:21
+msgid "Onsdag"
+msgstr ""
+
+#: inc/opening-hours.php:22
+msgid "Torsdag"
+msgstr ""
+
+#: inc/opening-hours.php:23
+msgid "Fredag"
+msgstr ""
+
+#: inc/opening-hours.php:24
+msgid "Lördag"
+msgstr ""
+
+#: inc/opening-hours.php:25
+msgid "Söndag"
+msgstr ""
+
+#. translators: %s: closing time
+#: inc/opening-hours.php:111
+#, php-format
+msgid "Öppet nu – stänger kl. %s"
+msgstr ""
+
+#: inc/opening-hours.php:126
+msgid "Stängt för idag"
+msgstr ""
+
+#: inc/opening-hours.php:126
+msgid "Stängt idag"
+msgstr ""
+
+#. translators: %s: opening time
+#: inc/opening-hours.php:129
+#, php-format
+msgid "Stängt just nu – öppnar kl. %s idag"
+msgstr ""
+
+#. translators: 1: "Stängt idag" or "Stängt för idag", 2: opening time
+#: inc/opening-hours.php:132
+#, php-format
+msgid "%1$s – öppnar i morgon kl. %2$s"
+msgstr ""
+
+#. translators: 1: "Stängt idag" or "Stängt för idag", 2: weekday, 3: opening time
+#: inc/opening-hours.php:137
+#, php-format
+msgid "%1$s – öppnar på %2$s kl. %3$s"
+msgstr ""
+
+#. translators: %s: item name
+#: inc/post-types.php:29
+#, php-format
+msgid "Lägg till %s"
+msgstr ""
+
+#. translators: %s: item name
+#: inc/post-types.php:31
+#, php-format
+msgid "Redigera %s"
+msgstr ""
+
+#. translators: %s: item name
+#: inc/post-types.php:33
+#, php-format
+msgid "Ny %s"
+msgstr ""
+
+#. translators: %s: items name
+#: inc/post-types.php:35
+#, php-format
+msgid "Sök %s"
+msgstr ""
+
+#: inc/post-types.php:36
+msgid "Inget hittades"
+msgstr ""
+
+#: inc/post-types.php:37
+msgid "Inget hittades i papperskorgen"
+msgstr ""
+
+#: inc/post-types.php:82
+msgid "Workshop/datum"
+msgstr ""
+
+#: inc/post-types.php:82
+msgid "Workshops & datum"
+msgstr ""
+
+#: inc/post-types.php:102
+msgid "Fråga"
+msgstr ""
+
+#: inc/post-types.php:116
+msgid "Priskategori"
+msgstr ""
+
+#: inc/post-types.php:116
+msgid "Priskategorier"
+msgstr ""
+
+#: inc/post-types.php:117
+msgid "Menykategori"
+msgstr ""
+
+#: inc/post-types.php:117
+msgid "Menykategorier"
+msgstr ""
+
+#: inc/post-types.php:118
+msgid "FAQ-kategori"
+msgstr ""
+
+#: inc/post-types.php:118
+msgid "FAQ-kategorier"
+msgstr ""
+
+#: inc/post-types.php:125
+#: inc/post-types.php:147
+msgid "Gallerikategorier"
+msgstr ""
+
+#: inc/post-types.php:146
+msgid "Kom igång"
+msgstr ""
+
+#: inc/setup.php:100
+msgid "Blogg – sidopanel"
+msgstr ""
+
+#: inc/setup.php:102
+msgid "Visas bredvid nyheter och inlägg om den innehåller widgetar."
+msgstr ""
+
+#: inc/setup.php:110
+msgid "Sidfot – extra kolumn"
+msgstr ""
+
+#: inc/setup.php:112
+msgid "Visas som en extra kolumn i sidfoten, till exempel för ett Instagram- eller recensionswidget."
+msgstr ""
+
+#. Template Name of the theme
+#: inc/setup.php:201
+#: templates/template-experience.php:3
+msgid "Upplevelse / event"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/setup.php:202
+#: templates/template-wide.php:3
+msgid "Bred"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/setup.php:203
+#: templates/template-narrow.php:3
+msgid "Smal (text)"
+msgstr ""
+
+#. Template Name of the theme
+#: inc/setup.php:204
+#: templates/template-full-width.php:3
+msgid "Full bredd (Elementor)"
+msgstr ""
+
+#: inc/template-tags.php:40
+msgid "Skapa en meny"
+msgstr ""
+
+#. translators: %s: menu item
+#: inc/template-tags.php:56
+#, php-format
+msgid "Visa undermeny för %s"
+msgstr ""
+
+#: inc/template-tags.php:88
+msgid "Hem"
+msgstr ""
+
+#. translators: %s: search query
+#: inc/template-tags.php:109
+#: index.php:16
+#, php-format
+msgid "Sökresultat för \"%s\""
+msgstr ""
+
+#: inc/template-tags.php:128
+#: inc/template-tags.php:132
+#: inc/template-tags.php:141
+msgid "Brödsmulor"
+msgstr ""
+
+#: inc/template-tags.php:214
+msgid "Sida"
+msgstr ""
+
+#. translators: %d: number of items
+#: inc/woocommerce.php:86
+#, php-format
+msgid "Varukorg, %d vara"
+msgid_plural "Varukorg, %d varor"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/woocommerce.php:121
+msgid "Presentkort är giltiga i 1 år från köpsdatumet."
+msgstr ""
+
+#: index.php:23
+msgid "Nyheter"
+msgstr ""
+
+#: index.php:40
+msgid "Inget hittades."
+msgstr ""
+
+#: searchform.php:13
+#: searchform.php:15
+msgid "Sök"
+msgstr ""
+
+#: searchform.php:14
+msgid "Sök på sajten …"
+msgstr ""
+
+#: single.php:40
+msgid "Föregående:"
+msgstr ""
+
+#: single.php:41
+msgid "Nästa:"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:22
+msgid "Våra öppettider"
+msgstr ""
+
+#: template-parts/footer/site-footer.php:72
+msgid "Villkor"
+msgstr ""
+
+#: templates/template-experience.php:57
+msgid "Fler aktiviteter & event"
+msgstr ""

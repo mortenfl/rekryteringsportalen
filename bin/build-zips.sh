@@ -10,10 +10,11 @@ version() { grep -m1 -E '^\s*\*?\s*Version:' "$1" | sed -E 's/.*Version:\s*//' |
 
 build() { # <parent dir> <slug> <header file> <zip prefix>
 	local v; v="$(version "$1/$2/$3")"
-	( cd "$1" && zip -qr "../dist/$4-$v.zip" "$2" -x "*/tests/*" )
+	( cd "$1" && zip -qr "../dist/$4-$v.zip" "$2" -x "*/tests/*" "*/node_modules/*" )
 	echo "dist/$4-$v.zip"
 }
 
 build plugins rekryteringsportalen-core rekryteringsportalen-core.php rekryteringsportalen-core
 build plugins rekryteringsportalen-xls-import rekryteringsportalen-xls-import.php rekryteringsportalen-xls-import
 build themes rekryteringsportalen style.css rekryteringsportalen-tema
+build themes perla style.css perla-tema

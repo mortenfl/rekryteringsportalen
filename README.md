@@ -12,6 +12,8 @@ Funktionerna ligger i pluginet så att företag, omdömen och inställningar fin
 
 Krav: WordPress 6.6+ och PHP 8.1+. Inga betalda plugins behövs.
 
+> Repot innehåller även **Perla**, ett separat tema för smyckescaféet Perla Stockholm (perlasthlm.se). Se [`themes/perla/README.md`](themes/perla/README.md).
+
 ---
 
 ## Installation

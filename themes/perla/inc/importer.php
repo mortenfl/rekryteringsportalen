@@ -414,7 +414,7 @@ class Perla_Importer {
 						$value = 'featured' === $key ? ( $value ? '1' : '' ) : $value;
 						update_post_meta( $id, $keys[ $key ], is_array( $value ) ? $value : (string) $value );
 					}
-					if ( ! empty( $page['excerpt'] ) && ! get_post_meta( $id, '_perla_exp_summary', true ) ) {
+					if ( ! empty( $page['excerpt'] ) && ( $this->opts['update_pages'] || ! get_post_meta( $id, '_perla_exp_summary', true ) ) ) {
 						update_post_meta( $id, '_perla_exp_summary', $page['excerpt'] );
 					}
 				}
