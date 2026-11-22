@@ -1,0 +1,13 @@
+source,target,regex,code,type,match,hits,title,status
+/workshop/,/smyckesworkshop/,0,301,url,url,0,Trasig länk på /events/,enabled
+/boka-bord-2/,/boka-bord/,0,301,url,url,0,Dubblett av Boka bord,enabled
+/my-bookings/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/thank-you/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/tack-for-din-bokning/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/appointment-reschedule/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/appointment-cancellation-confirmation/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/cancel-appointment/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/cancel-payment/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/bookingpress-waiting-payment/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/bookingpress-complete-payment/,/boka-bord/,0,301,url,url,0,BookingPress (ersatt av resOS),enabled
+/wishlist-2/,/webshop/,0,301,url,url,0,Önskelista (Shopkeeper),enabled
