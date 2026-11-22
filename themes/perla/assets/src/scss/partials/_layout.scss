@@ -1,0 +1,61 @@
+.perla-container {
+	width: 100%;
+	max-width: calc(var(--perla-container) + 2 * var(--perla-gutter));
+	margin-inline: auto;
+	padding-inline: var(--perla-gutter);
+}
+.perla-container--content { max-width: calc(860px + 2 * var(--perla-gutter)); }
+.perla-container--narrow { max-width: calc(720px + 2 * var(--perla-gutter)); }
+
+.perla-section { padding-block: var(--perla-space); }
+.perla-section--tight-top { padding-top: calc(var(--perla-space) * 0.5); }
+.perla-section--surface { background: var(--perla-color-surface); }
+.perla-section + .perla-section:not(.perla-section--surface):not(.perla-section--season) { padding-top: calc(var(--perla-space) * 0.4); }
+.perla-section__more { margin: 2rem 0 0; text-align: center; }
+
+.perla-section-heading {
+	max-width: 46rem;
+	margin: 0 auto clamp(1.75rem, 4vw, 2.75rem);
+	text-align: center;
+}
+.perla-section-heading__title { margin-bottom: 0.35em; }
+.perla-section-heading__title::after {
+	content: "";
+	display: block;
+	width: 64px; height: 1px;
+	margin: 0.6em auto 0;
+	background: var(--perla-gradient);
+}
+.perla-section-heading__intro { color: var(--perla-color-muted); font-size: 1.05rem; }
+.perla-section-heading[style*="left"] .perla-section-heading__title::after { margin-left: 0; }
+
+.perla-grid {
+	display: grid;
+	gap: var(--perla-gap);
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, max(220px, calc((100% - (var(--perla-columns) - 1) * var(--perla-gap)) / var(--perla-columns)))), 1fr));
+}
+.perla-grid--masonry {
+	display: block;
+	columns: var(--perla-columns) 220px;
+	column-gap: var(--perla-gap);
+}
+.perla-grid--masonry > * { break-inside: avoid; margin-bottom: var(--perla-gap); }
+
+.perla-split {
+	display: grid;
+	gap: clamp(1.5rem, 5vw, 4rem);
+	align-items: center;
+}
+.perla-split .perla-section-heading { text-align: left; margin-inline: 0; }
+.perla-split .perla-section-heading__title::after { margin-left: 0; }
+.perla-split__panel { padding: clamp(1.25rem, 3vw, 2.25rem); background: var(--perla-color-bg); border-radius: var(--perla-radius-card); box-shadow: var(--perla-shadow); }
+@media (min-width: 900px) {
+	.perla-split { grid-template-columns: 1fr 1.1fr; }
+	.perla-split--center { grid-template-columns: 1.4fr 1fr; }
+}
+
+.perla-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+
+.perla-empty { padding: 1rem 1.25rem; border: 1px dashed var(--perla-color-border); border-radius: var(--perla-radius-input); color: var(--perla-color-muted); }
+
+.perla-main { display: block; min-height: 40vh; }

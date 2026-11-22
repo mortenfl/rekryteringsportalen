@@ -1,0 +1,76 @@
+input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]),
+select,
+textarea {
+	width: 100%;
+	min-height: 48px;
+	padding: 0.7rem 0.9rem;
+	border: 1px solid color-mix(in srgb, var(--perla-color-border) 60%, var(--perla-color-muted));
+	border-radius: var(--perla-radius-input);
+	background: var(--perla-color-bg);
+	color: var(--perla-color-text);
+	font: inherit;
+	transition: border-color 0.2s var(--perla-ease), box-shadow 0.2s var(--perla-ease);
+}
+input:focus, select:focus, textarea:focus {
+	border-color: var(--perla-color-primary-strong);
+	outline: none;
+	box-shadow: 0 0 0 3px color-mix(in srgb, var(--perla-color-primary) 25%, transparent);
+}
+input[type="checkbox"], input[type="radio"] { width: 1.15rem; height: 1.15rem; accent-color: var(--perla-color-primary-strong); }
+label, legend { color: var(--perla-color-heading); font-size: 0.92rem; font-weight: 500; }
+fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+
+.perla-form-wrap { max-width: 760px; }
+.perla-content .perla-form-wrap { margin-block: 1rem 2rem; }
+.perla-form {
+	padding: clamp(1.25rem, 4vw, 2.25rem);
+	background: var(--perla-color-surface);
+	border: 1px solid var(--perla-color-border);
+	border-radius: var(--perla-radius-card);
+}
+.perla-form__grid { display: grid; gap: 1.1rem 1.25rem; }
+@media (min-width: 640px) { .perla-form__grid { grid-template-columns: 1fr 1fr; } }
+.perla-field { display: flex; flex-direction: column; gap: 0.35rem; }
+.perla-field--wide, .perla-field--textarea { grid-column: 1 / -1; }
+.perla-field legend { margin-bottom: 0.5rem; }
+.perla-choice {
+	display: flex;
+	align-items: flex-start;
+	gap: 0.6rem;
+	margin-bottom: 0.45rem;
+	padding: 0.65rem 0.85rem;
+	background: var(--perla-color-bg);
+	border: 1px solid var(--perla-color-border);
+	border-radius: var(--perla-radius-input);
+	font-weight: 400;
+	cursor: pointer;
+}
+.perla-choice:has(input:checked) { border-color: var(--perla-color-primary-strong); background: color-mix(in srgb, var(--perla-color-accent) 22%, var(--perla-color-bg)); }
+.perla-choice input { margin-top: 0.2rem; }
+.perla-required { color: var(--perla-color-primary-strong); }
+.has-error input, .has-error textarea, .has-error select { border-color: var(--perla-color-error); }
+.perla-field__error { margin: 0; color: var(--perla-color-error); font-size: 0.875rem; }
+.perla-form__consent { display: flex; gap: 0.6rem; align-items: flex-start; margin-top: 1.25rem; }
+.perla-form__consent label { font-weight: 400; color: var(--perla-color-text); }
+.perla-form__consent input { margin-top: 0.25rem; flex: none; }
+.perla-form__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; margin: 1.25rem 0 0; }
+.perla-form__note { color: var(--perla-color-muted); font-size: 0.85rem; }
+.perla-form__hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.perla-anchor { display: block; position: relative; top: -1rem; }
+
+.perla-notice {
+	display: flex;
+	gap: 0.75rem;
+	align-items: flex-start;
+	margin-bottom: 1.25rem;
+	padding: 1rem 1.25rem;
+	border-radius: var(--perla-radius-input);
+	border: 1px solid;
+}
+.perla-notice p { margin: 0 0 0.35rem; }
+.perla-notice ul { margin: 0; padding-left: 1.1rem; }
+.perla-notice--success { color: var(--perla-color-success); background: #f1f8f3; border-color: #cfe5d6; }
+.perla-notice--error { color: var(--perla-color-error); background: #fcf2f3; border-color: #f0cdd2; flex-direction: column; }
+.perla-notice--error a { color: inherit; }
+
+.perla-search { display: flex; gap: 0.5rem; max-width: 520px; }

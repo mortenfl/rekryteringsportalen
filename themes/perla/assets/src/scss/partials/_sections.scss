@@ -1,0 +1,175 @@
+// Hero.
+.perla-hero {
+	position: relative;
+	display: flex;
+	align-items: flex-end;
+	min-height: clamp(520px, 82vh, 820px);
+	overflow: hidden;
+	color: #fff;
+	isolation: isolate;
+}
+.perla-hero__media { position: absolute; inset: 0; z-index: -1; background: var(--perla-color-heading); }
+.perla-hero__media img, .perla-hero__video { width: 100%; height: 100%; object-fit: cover; }
+.perla-hero__media::after {
+	content: "";
+	position: absolute; inset: 0;
+	background: linear-gradient(180deg, rgba(58, 36, 40, calc(var(--perla-hero-overlay) * 0.4)) 0%, rgba(58, 36, 40, var(--perla-hero-overlay)) 55%, rgba(58, 36, 40, calc(var(--perla-hero-overlay) + 0.25)) 100%);
+}
+.perla-hero__content { padding-block: clamp(3rem, 10vh, 6rem); }
+.perla-hero__eyebrow {
+	display: inline-flex; align-items: center; gap: 0.75rem;
+	margin-bottom: 1rem;
+	font-size: 0.85rem;
+	letter-spacing: 0.22em;
+	text-transform: uppercase;
+}
+.perla-hero__eyebrow::before { content: ""; width: 40px; height: 1px; background: currentColor; opacity: 0.8; }
+.perla-hero__title {
+	max-width: 14ch;
+	margin-bottom: 0.25em;
+	color: #fff;
+	font-size: clamp(2.8rem, 8vw, 5.75rem);
+	font-weight: 500;
+	line-height: 1;
+	text-transform: uppercase;
+	letter-spacing: 0.02em;
+}
+.perla-hero__subtitle { margin-bottom: 1.75rem; font-size: clamp(1.1rem, 2.2vw, 1.45rem); letter-spacing: 0.14em; text-transform: uppercase; }
+.perla-hero .perla-status { margin-top: 1.5rem; color: #fff; }
+.perla-hero .perla-status__dot { background: #f4e3e0; }
+
+// Season / feature.
+.perla-section--season { padding-block: clamp(2.5rem, 6vw, 4.5rem); }
+.perla-feature {
+	display: grid;
+	gap: clamp(1.5rem, 4vw, 3.5rem);
+	align-items: center;
+	padding: clamp(1.25rem, 3vw, 2rem);
+	background: var(--perla-color-surface);
+	border-radius: calc(var(--perla-radius-card) * 1.5);
+}
+@media (min-width: 820px) { .perla-feature.has-media { grid-template-columns: 0.9fr 1.1fr; } }
+.perla-feature__media img { width: 100%; aspect-ratio: 6 / 5; object-fit: cover; border-radius: var(--perla-radius-card); }
+.perla-feature__text { font-size: 1.1rem; }
+
+// Page header.
+.perla-page-header {
+	position: relative;
+	padding-block: clamp(2.5rem, 6vw, 4.5rem) clamp(1.5rem, 4vw, 2.5rem);
+	background: linear-gradient(180deg, var(--perla-color-surface), var(--perla-color-bg));
+	text-align: center;
+}
+.perla-page-header__title { margin-bottom: 0.25em; }
+.perla-page-header__title::after { content: ""; display: block; width: 72px; height: 1px; margin: 0.5em auto 0; background: var(--perla-gradient); }
+.perla-page-header__intro { max-width: 44rem; margin-inline: auto; color: var(--perla-color-muted); font-size: 1.1rem; }
+
+.perla-breadcrumbs { margin-bottom: 1rem; font-size: 0.85rem; color: var(--perla-color-muted); }
+.perla-breadcrumbs ol { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 0.5rem; margin: 0; padding: 0; list-style: none; }
+.perla-breadcrumbs li + li::before { content: "·"; margin-right: 0.5rem; color: var(--perla-color-accent); }
+.perla-breadcrumbs a { color: inherit; text-decoration: none; }
+.perla-breadcrumbs a:hover { color: var(--perla-color-primary-strong); }
+
+// Experience pages.
+.perla-experience__hero { padding-block: clamp(2rem, 5vw, 3.5rem); background: linear-gradient(180deg, var(--perla-color-surface), var(--perla-color-bg)); }
+.perla-experience__grid { display: grid; gap: clamp(1.5rem, 4vw, 3rem); }
+@media (min-width: 960px) { .perla-experience__grid { grid-template-columns: 1.6fr 1fr; align-items: start; } }
+.perla-experience__intro .perla-breadcrumbs ol { justify-content: flex-start; }
+.perla-experience__intro .perla-page-header__title::after { margin-left: 0; }
+.perla-experience__intro .perla-page-header__intro { margin-left: 0; }
+.perla-experience__media { margin: 1.5rem 0 0; }
+.perla-experience__media img { width: 100%; max-height: 520px; object-fit: cover; border-radius: var(--perla-radius-card); }
+@media (min-width: 960px) { .perla-experience .perla-facts-box { position: sticky; top: calc(var(--perla-header-height) + 1.5rem); } }
+
+// Page content (block editor output).
+.perla-content > * { margin-block: 0 1.15em; }
+.perla-content > :is(h2, h3, h4) { margin-top: 1.75em; }
+.perla-content > :first-child { margin-top: 0; }
+.perla-content .wp-block-image img { border-radius: var(--perla-radius-card); }
+.perla-content .wp-block-image { margin-block: 2rem; }
+.perla-content .alignwide { width: min(100vw - 2 * var(--perla-gutter), var(--perla-container)); max-width: none; margin-inline: calc(50% - min(50vw - var(--perla-gutter), var(--perla-container) / 2)); }
+.perla-content .alignfull { width: 100vw; max-width: none; margin-inline: calc(50% - 50vw); }
+.perla-content ul:not([class*="perla"]) li::marker { color: var(--perla-color-primary); }
+.perla-content details.wp-block-details { padding: 0.9rem 0; border-bottom: 1px solid var(--perla-color-border); }
+.perla-content details.wp-block-details summary { color: var(--perla-color-heading); font-family: var(--perla-font-heading); font-size: 1.25rem; cursor: pointer; }
+.perla-content .perla-grid, .perla-content .perla-prices, .perla-content .perla-menu { margin-block: 1.5rem 2rem; }
+.perla-content .wp-block-buttons { margin-block: 1.5rem; }
+
+.perla-featured { margin: 1.5rem 0 2rem; }
+.perla-featured img { width: 100%; border-radius: var(--perla-radius-card); }
+.perla-post-meta { color: var(--perla-color-muted); font-size: 0.85rem; letter-spacing: 0.04em; }
+.perla-post-meta a { color: inherit; }
+
+.perla-posts { display: grid; gap: var(--perla-gap); grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.perla-posts--list { grid-template-columns: 1fr; max-width: 860px; margin-inline: auto; }
+@media (min-width: 700px) { .perla-posts--list .perla-card { flex-direction: row; } .perla-posts--list .perla-card__media { flex: 0 0 38%; aspect-ratio: auto; } }
+
+.pagination, .nav-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem; margin-top: 2.5rem; }
+.page-numbers { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; padding: 0 0.75rem; border: 1px solid var(--perla-color-border); border-radius: 999px; color: var(--perla-color-heading); text-decoration: none; }
+.page-numbers.current, .page-numbers:hover { background: var(--perla-color-primary-strong); border-color: var(--perla-color-primary-strong); color: #fff; }
+.post-navigation .nav-links { justify-content: space-between; }
+
+.perla-404 { text-align: center; }
+.perla-404 .perla-buttons { justify-content: center; margin-block: 1.5rem; }
+.perla-404 .perla-search { margin-inline: auto; }
+
+// Footer.
+.perla-footer {
+	margin-top: 0;
+	padding-block: clamp(3rem, 7vw, 5rem) 1.5rem;
+	background: var(--perla-color-surface);
+	border-top: 1px solid var(--perla-color-border);
+	font-size: 0.95rem;
+}
+.perla-footer__grid { display: grid; gap: 2rem clamp(1.5rem, 4vw, 3rem); }
+@media (min-width: 640px) { .perla-footer__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .perla-footer__grid { grid-template-columns: repeat(var(--perla-columns), 1fr); } }
+.perla-footer__brand {
+	margin-bottom: 1rem;
+	font-family: var(--perla-font-heading);
+	font-size: 1.75rem;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	background: var(--perla-gradient);
+	-webkit-background-clip: text;
+	background-clip: text;
+	color: transparent;
+}
+.perla-footer__title { margin-bottom: 1rem; font-family: var(--perla-font-body); font-size: 0.8rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--perla-color-primary-strong); }
+.perla-footer__menu { margin: 0; padding: 0; list-style: none; columns: 2 140px; column-gap: 1.5rem; }
+.perla-footer__menu li { break-inside: avoid; }
+.perla-footer__menu a { display: inline-block; padding: 0.3rem 0; color: var(--perla-color-text); text-decoration: none; }
+.perla-footer__menu a:hover { color: var(--perla-color-primary-strong); }
+.perla-footer .perla-hours__table { font-size: 0.92rem; }
+.perla-footer .perla-newsletter .perla-section-heading__title { font-size: 1.5rem; }
+.perla-footer__bottom {
+	display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+	gap: 0.75rem 1.5rem;
+	margin-top: clamp(2rem, 5vw, 3rem);
+	padding-top: 1.5rem;
+	border-top: 1px solid var(--perla-color-border);
+	color: var(--perla-color-muted);
+	font-size: 0.85rem;
+}
+.perla-footer__bottom p { margin: 0; }
+.perla-footer__legal { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; margin: 0; padding: 0; list-style: none; }
+.perla-footer__legal a { color: inherit; }
+
+// Sticky mobile booking bar.
+.perla-mobile-cta { display: none; }
+@media (max-width: 760px) {
+	.has-mobile-cta .perla-mobile-cta {
+		position: fixed;
+		left: 0; right: 0; bottom: 0;
+		z-index: 40;
+		display: block;
+		padding: 0.6rem 1rem calc(0.6rem + env(safe-area-inset-bottom));
+		background: color-mix(in srgb, var(--perla-color-bg) 94%, transparent);
+		border-top: 1px solid var(--perla-color-border);
+		backdrop-filter: blur(8px);
+		transform: translateY(0);
+		transition: transform 0.3s var(--perla-ease);
+	}
+	.has-mobile-cta .perla-mobile-cta .perla-button { width: 100%; }
+	.has-mobile-cta .perla-mobile-cta.is-hidden { transform: translateY(110%); }
+	.has-mobile-cta .perla-footer { padding-bottom: calc(1.5rem + 72px); }
+}

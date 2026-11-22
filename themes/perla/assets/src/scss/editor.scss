@@ -1,0 +1,18 @@
+/*! Perla – block editor styles. */
+@use "partials/tokens";
+
+.editor-styles-wrapper {
+	background: var(--perla-color-bg);
+	color: var(--perla-color-text);
+	font-family: var(--perla-font-body);
+	font-size: var(--perla-font-size);
+	line-height: var(--perla-line-height);
+}
+.editor-styles-wrapper :is(h1, h2, h3, h4, .editor-post-title__input) {
+	color: var(--perla-color-heading);
+	font-family: var(--perla-font-heading);
+	font-weight: var(--perla-heading-weight);
+	line-height: 1.15;
+}
+.editor-styles-wrapper a { color: var(--perla-color-primary-strong); }
+.editor-styles-wrapper .wp-block-button__link { border-radius: var(--perla-radius-button); background: var(--perla-color-primary-strong); color: #fff; }

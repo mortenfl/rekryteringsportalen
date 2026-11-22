@@ -1,0 +1,12 @@
+/*!
+ * Perla theme – main stylesheet. Colours, fonts and sizes come from Theme Adjustments
+ * through CSS custom properties (--perla-*).
+ */
+@use "partials/tokens";
+@use "partials/base";
+@use "partials/layout";
+@use "partials/buttons";
+@use "partials/header";
+@use "partials/forms";
+@use "partials/components";
+@use "partials/sections";

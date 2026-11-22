@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/wp/6.6/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"layout": { "contentSize": "760px", "wideSize": "1200px" },
+		"color": {
+			"defaultPalette": false,
+			"defaultGradients": false,
+			"palette": [
+				{ "slug": "rose-gold", "name": "Rosa guld", "color": "#b76e79" },
+				{ "slug": "rose-gold-strong", "name": "Mörk rosa guld", "color": "#8e4b57" },
+				{ "slug": "rose-gold-light", "name": "Ljus rosa guld", "color": "#e8c4c0" },
+				{ "slug": "pearl", "name": "Pärlvit", "color": "#fbf7f4" },
+				{ "slug": "white", "name": "Vit", "color": "#ffffff" },
+				{ "slug": "plum", "name": "Mörk rosé", "color": "#5e3a3f" },
+				{ "slug": "text", "name": "Text", "color": "#3a2e2f" }
+			],
+			"gradients": [
+				{ "slug": "rose-gold", "name": "Rosa guld (metallisk)", "gradient": "linear-gradient(120deg,#b76e79 0%,#e3b3a6 45%,#c98e8f 60%,#b76e79 100%)" }
+			]
+		},
+		"typography": {
+			"fontFamilies": [
+				{ "slug": "heading", "name": "Cormorant Garamond", "fontFamily": "\"Cormorant Garamond\", Garamond, serif" },
+				{ "slug": "body", "name": "Jost", "fontFamily": "Jost, system-ui, sans-serif" }
+			],
+			"fontSizes": [
+				{ "slug": "small", "name": "Liten", "size": "0.875rem" },
+				{ "slug": "medium", "name": "Mellan", "size": "1.0625rem" },
+				{ "slug": "large", "name": "Stor", "size": "1.35rem" },
+				{ "slug": "x-large", "name": "Extra stor", "size": "2rem" }
+			]
+		},
+		"spacing": { "units": [ "px", "rem", "%", "vw" ] }
+	}
+}

@@ -1,0 +1,21 @@
+{
+  "name": "perla-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build tooling for the Perla WordPress theme.",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "npm run build:css && npm run build:js && npm run fonts",
+    "build:css": "sass --no-source-map --style=compressed assets/src/scss:assets/dist/css",
+    "build:js": "esbuild assets/src/js/*.js --bundle --minify --format=iife --target=es2019 --outdir=assets/dist/js",
+    "watch": "npm run build:css -- --watch",
+    "fonts": "node bin/copy-fonts.mjs",
+    "pot": "wp i18n make-pot . languages/perla.pot --exclude=node_modules,assets/src,demo"
+  },
+  "devDependencies": {
+    "@fontsource/cormorant-garamond": "^5.1.0",
+    "@fontsource/jost": "^5.1.0",
+    "esbuild": "^0.24.0",
+    "sass": "^1.80.0"
+  }
+}

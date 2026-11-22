@@ -1,0 +1,58 @@
+.perla-button,
+.wp-block-button__link,
+.wp-element-button,
+button.perla-button,
+input[type="submit"] {
+	--_bg: var(--perla-color-primary-strong);
+	--_fg: #fff;
+	--_bd: var(--perla-color-primary-strong);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.5em;
+	min-height: 48px;
+	padding: 0.75em 1.6em;
+	border: 1px solid var(--_bd);
+	border-radius: var(--perla-radius-button);
+	background: var(--_bg);
+	color: var(--_fg);
+	font-family: var(--perla-font-body);
+	font-size: 0.95rem;
+	font-weight: 500;
+	letter-spacing: 0.04em;
+	line-height: 1.2;
+	text-align: center;
+	text-decoration: none;
+	cursor: pointer;
+	transition: background-color 0.25s var(--perla-ease), color 0.25s var(--perla-ease), border-color 0.25s var(--perla-ease), transform 0.25s var(--perla-ease), box-shadow 0.25s var(--perla-ease);
+}
+.perla-button:hover,
+.wp-block-button__link:hover,
+.wp-element-button:hover,
+input[type="submit"]:hover {
+	--_bg: var(--perla-color-heading);
+	--_bd: var(--perla-color-heading);
+	color: var(--_fg);
+}
+body:not(.buttons-outline) .perla-button:hover { text-decoration: none; }
+
+.buttons-outline .perla-button:not(.perla-button--light),
+.perla-button--outline,
+.is-style-outline .wp-block-button__link {
+	--_bg: transparent;
+	--_fg: var(--perla-color-primary-strong);
+}
+.buttons-outline .perla-button:not(.perla-button--light):hover,
+.perla-button--outline:hover,
+.is-style-outline .wp-block-button__link:hover {
+	--_bg: var(--perla-color-primary-strong);
+	--_fg: #fff;
+}
+.perla-button--light { --_bg: #fff; --_fg: var(--perla-color-heading); --_bd: #fff; }
+.perla-button--light:hover { --_bg: var(--perla-color-accent); --_bd: var(--perla-color-accent); --_fg: var(--perla-color-heading); }
+.perla-button--small { min-height: 40px; padding: 0.55em 1.2em; font-size: 0.875rem; }
+.perla-button--large { min-height: 54px; padding: 0.9em 2em; font-size: 1rem; }
+.perla-button .perla-icon { width: 1.1em; height: 1.1em; }
+
+body.perla-btn-hover-lift .perla-button:hover,
+.perla-hover-lift .perla-button:hover { transform: translateY(-2px); box-shadow: var(--perla-shadow); }

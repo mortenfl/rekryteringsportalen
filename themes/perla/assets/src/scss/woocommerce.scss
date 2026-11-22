@@ -1,0 +1,69 @@
+/*! Perla – WooCommerce styles (loaded only on shop, cart, checkout and account pages). */
+.perla-shop { padding-block: clamp(2rem, 5vw, 3.5rem) var(--perla-space); }
+.perla-shop .perla-breadcrumbs ol { justify-content: flex-start; }
+.woocommerce-products-header__title { text-align: center; }
+
+.woocommerce ul.products {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+	gap: var(--perla-gap);
+	margin: 0 0 2rem;
+	padding: 0;
+}
+.woocommerce ul.products::before, .woocommerce ul.products::after { display: none; }
+.woocommerce ul.products li.product {
+	float: none;
+	width: auto;
+	margin: 0;
+	padding: 0 0 1.25rem;
+	text-align: center;
+	background: var(--perla-color-bg);
+	border-radius: var(--perla-radius-card);
+	box-shadow: var(--perla-shadow);
+	overflow: hidden;
+}
+.woocommerce ul.products li.product a img { margin: 0 0 1rem; aspect-ratio: 1; object-fit: cover; }
+.woocommerce ul.products li.product .woocommerce-loop-product__title { padding: 0 1rem; color: var(--perla-color-heading); font-family: var(--perla-font-heading); font-size: 1.3rem; }
+.woocommerce ul.products li.product .price { color: var(--perla-color-text); font-size: 1rem; }
+.woocommerce ul.products li.product .button { margin-top: 0.5rem; }
+
+.woocommerce .button, .woocommerce button.button, .woocommerce a.button, .woocommerce input.button, .woocommerce #respond input#submit,
+.woocommerce .button.alt, .woocommerce button.button.alt, .woocommerce a.button.alt {
+	display: inline-flex; align-items: center; justify-content: center;
+	min-height: 44px;
+	padding: 0.7em 1.4em;
+	border: 1px solid var(--perla-color-primary-strong);
+	border-radius: var(--perla-radius-button);
+	background: var(--perla-color-primary-strong);
+	color: #fff;
+	font-family: var(--perla-font-body);
+	font-weight: 500;
+	letter-spacing: 0.03em;
+}
+.woocommerce .button:hover, .woocommerce button.button:hover, .woocommerce a.button:hover,
+.woocommerce .button.alt:hover, .woocommerce button.button.alt:hover, .woocommerce a.button.alt:hover { background: var(--perla-color-heading); border-color: var(--perla-color-heading); color: #fff; }
+
+.woocommerce span.onsale { min-width: 0; min-height: 0; padding: 0.3rem 0.8rem; border-radius: 999px; background: var(--perla-color-sale); line-height: 1.4; }
+.woocommerce div.product .product_title { font-size: var(--perla-h2); }
+.woocommerce div.product p.price, .woocommerce div.product span.price { color: var(--perla-color-heading); font-size: 1.5rem; }
+.woocommerce div.product div.images img { border-radius: var(--perla-radius-card); }
+.woocommerce div.product .woocommerce-tabs ul.tabs li { border-radius: var(--perla-radius-input) var(--perla-radius-input) 0 0; background: var(--perla-color-surface); border-color: var(--perla-color-border); }
+.woocommerce div.product .woocommerce-tabs ul.tabs li.active { background: var(--perla-color-bg); }
+.woocommerce .quantity .qty { width: 4.5em; min-height: 44px; }
+
+.woocommerce-message, .woocommerce-info, .woocommerce-error { border-top-color: var(--perla-color-primary); background: var(--perla-color-surface); border-radius: 0 0 var(--perla-radius-input) var(--perla-radius-input); }
+.woocommerce-message::before, .woocommerce-info::before { color: var(--perla-color-primary); }
+
+.woocommerce table.shop_table { border-color: var(--perla-color-border); border-radius: var(--perla-radius-card); }
+.woocommerce-cart .cart-collaterals .cart_totals, .woocommerce-checkout #order_review { padding: 1.5rem; background: var(--perla-color-surface); border-radius: var(--perla-radius-card); }
+.woocommerce form .form-row input.input-text, .woocommerce form .form-row textarea { border-radius: var(--perla-radius-input); }
+
+.woocommerce nav.woocommerce-pagination ul { border: 0; }
+.woocommerce nav.woocommerce-pagination ul li { border: 0; margin: 0 0.2rem; }
+.woocommerce nav.woocommerce-pagination ul li a, .woocommerce nav.woocommerce-pagination ul li span { min-width: 44px; padding: 0.7rem; border-radius: 999px; }
+.woocommerce nav.woocommerce-pagination ul li span.current { background: var(--perla-color-primary-strong); color: #fff; }
+
+@media (max-width: 768px) {
+	.woocommerce div.product div.images, .woocommerce div.product div.summary { float: none; width: 100%; }
+	.woocommerce table.shop_table_responsive tr td::before { color: var(--perla-color-heading); }
+}

@@ -1,0 +1,17 @@
+/*
+Theme Name: Perla
+Theme URI: https://www.perlasthlm.se/
+Author: Perla Stockholm
+Description: Ljust och elegant tema i rosa guld och vitt för Perla Stockholm – smyckescaféet där du skapar dina egna smycken. Byggt för Elementor med fallback-mallar, bokning, förfrågningar, prislistor, cafémeny, öppettider och Theme Adjustments.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 6.8
+Requires PHP: 8.1
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: perla
+Domain Path: /languages
+Tags: e-commerce, one-column, custom-logo, custom-menu, editor-style, featured-images, translation-ready, accessibility-ready, block-styles, wide-blocks
+*/
+
+/* Stilarna laddas från assets/dist/css/main.css. Källkoden finns i assets/src/scss. */
