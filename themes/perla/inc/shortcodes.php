@@ -86,7 +86,7 @@ function perla_shortcodes() {
 			'perla_render_packages',
 			array(
 				'page'    => 0,
-				'columns' => 4,
+				'columns' => 2,
 				'title'   => '',
 			),
 		),

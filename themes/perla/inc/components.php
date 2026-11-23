@@ -350,7 +350,7 @@ function perla_render_packages( $a = array() ) {
 		$a,
 		array(
 			'page'    => get_queried_object_id(),
-			'columns' => 4,
+			'columns' => 2,
 			'title'   => '',
 		)
 	);
@@ -370,7 +370,7 @@ function perla_render_packages( $a = array() ) {
 			$html .= '</ul>';
 		}
 		if ( $pkg['price'] ) {
-			$html .= '<p class="perla-package__price">' . esc_html( perla_format_price( $pkg['price'], '', '' ) ) . ' <span>' . esc_html( $pkg['unit'] ? $pkg['unit'] : __( 'kr', 'perla' ) ) . '</span></p>';
+			$html .= '<p class="perla-package__price">' . esc_html( perla_format_price( $pkg['price'], '', '' ) ) . ( $pkg['unit'] && 'kr' !== trim( $pkg['unit'], ' .' ) ? ' <span>' . esc_html( preg_replace( '/^kr\.?\s*/', '', $pkg['unit'] ) ) . '</span>' : '' ) . '</p>';
 		}
 		if ( ! empty( $pkg['note'] ) ) {
 			$html .= '<p class="perla-package__note">' . esc_html( $pkg['note'] ) . '</p>';
