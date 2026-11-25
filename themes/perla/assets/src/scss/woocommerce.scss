@@ -11,7 +11,9 @@
 	padding: 0;
 }
 .woocommerce ul.products::before, .woocommerce ul.products::after { display: none; }
-.woocommerce ul.products li.product {
+.woocommerce ul.products li.product,
+.woocommerce ul.products[class*="columns-"] li.product,
+.woocommerce-page ul.products[class*="columns-"] li.product {
 	float: none;
 	width: auto;
 	margin: 0;
@@ -26,6 +28,9 @@
 .woocommerce ul.products li.product .woocommerce-loop-product__title { padding: 0 1rem; color: var(--perla-color-heading); font-family: var(--perla-font-heading); font-size: 1.3rem; }
 .woocommerce ul.products li.product .price { color: var(--perla-color-text); font-size: 1rem; }
 .woocommerce ul.products li.product .button { margin-top: 0.5rem; }
+.woocommerce ul.products li.product a.woocommerce-LoopProduct-link { display: block; text-decoration: none; }
+.woocommerce .woocommerce-result-count { margin: 0.75rem 0 1.5rem; color: var(--perla-color-muted); }
+.woocommerce .woocommerce-ordering select { width: auto; min-width: 220px; }
 
 .woocommerce .button, .woocommerce button.button, .woocommerce a.button, .woocommerce input.button, .woocommerce #respond input#submit,
 .woocommerce .button.alt, .woocommerce button.button.alt, .woocommerce a.button.alt {
@@ -67,3 +72,6 @@
 	.woocommerce div.product div.images, .woocommerce div.product div.summary { float: none; width: 100%; }
 	.woocommerce table.shop_table_responsive tr td::before { color: var(--perla-color-heading); }
 }
+
+// Block cart/checkout: the quantity selector draws its own border.
+.wc-block-components-quantity-selector input.wc-block-components-quantity-selector__input { min-height: 0; border: 0; border-radius: 0; box-shadow: none; }

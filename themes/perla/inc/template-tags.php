@@ -89,6 +89,24 @@ function perla_breadcrumb_trail() {
 	if ( is_front_page() ) {
 		return array();
 	}
+	$shop = function_exists( 'wc_get_page_id' ) ? (int) wc_get_page_id( 'shop' ) : 0;
+	if ( $shop > 0 && function_exists( 'is_woocommerce' ) && is_woocommerce() ) {
+		if ( is_shop() ) {
+			$trail[] = array( get_the_title( $shop ), '' );
+			return $trail;
+		}
+		$trail[] = array( get_the_title( $shop ), get_permalink( $shop ) );
+		if ( is_product() ) {
+			$terms = get_the_terms( get_queried_object_id(), 'product_cat' );
+			if ( $terms && ! is_wp_error( $terms ) ) {
+				$trail[] = array( $terms[0]->name, get_term_link( $terms[0] ) );
+			}
+			$trail[] = array( single_post_title( '', false ), '' );
+		} else {
+			$trail[] = array( single_term_title( '', false ), '' );
+		}
+		return $trail;
+	}
 	if ( is_page() ) {
 		foreach ( array_reverse( get_post_ancestors( get_queried_object_id() ) ) as $ancestor ) {
 			$trail[] = array( get_the_title( $ancestor ), get_permalink( $ancestor ) );
