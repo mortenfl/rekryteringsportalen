@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RP_THEME_VERSION', '1.2.0' );
+define( 'RP_THEME_VERSION', '1.3.0' );
 
 /**
  * Whether the companion plugin is active.
@@ -183,6 +183,39 @@ function rp_theme_fallback_menu(): void {
 	}
 	echo '</ul>';
 }
+
+/**
+ * Default site icon (favicon, app icons) when no Site Icon is chosen under Appearance → Customize.
+ * Feeding WordPress' own get_site_icon_url() means core prints the <link> tags and also answers
+ * /favicon.ico requests with it.
+ *
+ * @param string $url  Icon URL.
+ * @param int    $size Requested size in px.
+ */
+function rp_theme_default_site_icon( $url, $size ): string {
+	if ( (int) get_option( 'site_icon' ) ) {
+		return (string) $url;
+	}
+	$dir  = get_template_directory_uri() . '/assets/img/icons/';
+	$size = (int) $size;
+	if ( $size <= 32 ) {
+		return $dir . 'favicon-32.png';
+	}
+	return $dir . ( $size <= 180 ? 'apple-touch-icon.png' : 'site-icon-512.png' );
+}
+add_filter( 'get_site_icon_url', 'rp_theme_default_site_icon', 10, 2 );
+
+/**
+ * Multi-size favicon.ico for browsers that prefer it.
+ */
+function rp_theme_favicon_ico(): void {
+	if ( ! (int) get_option( 'site_icon' ) ) {
+		echo '<link rel="icon" href="' . esc_url( get_template_directory_uri() . '/assets/img/icons/favicon.ico' ) . '" sizes="any">' . "\n";
+	}
+}
+add_action( 'wp_head', 'rp_theme_favicon_ico', 98 );
+add_action( 'admin_head', 'rp_theme_favicon_ico', 98 );
+add_action( 'login_head', 'rp_theme_favicon_ico', 98 );
 
 /**
  * Pagination for archives.

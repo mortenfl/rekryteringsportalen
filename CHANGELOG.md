@@ -56,6 +56,9 @@
 
 ## Tema Rekryteringsportalen
 
+### 1.3.0
+- Favicon och appikoner (blå ruta med vitt R och guldstjärna): `favicon.ico` (16–256 px), 32 px, 180 px (Apple) och 512 px. Används automatiskt tills en egen webbplatsikon väljs under *Utseende → Anpassa*. Ikonen kan genereras om med `bin/make-icon.py`.
+
 ### 1.2.0
 - Rättat: sidnumreringen under företagslistan låg på höjden. Nu står den på en rad.
 - Länkar till "Lägg till ditt företag gratis" på företagslistan, säljsidan, i sidfoten och vid sökningar utan träffar.
