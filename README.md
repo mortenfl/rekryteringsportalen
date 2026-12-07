@@ -26,7 +26,8 @@ Krav: WordPress 6.6+ och PHP 8.1+. Inga betalda plugins behövs.
 4. Gå till *Inställningar → Permalänkar* och klicka på **Spara** en gång.
 5. Valfritt: välj en statisk startsida under *Inställningar → Läsning*. Temats `front-page.php` används oavsett.
 6. Fyll i *Inställningar → Rekryteringsportalen*: priser, e-post för notiser och minsta antal omdömen för topplistorna.
-7. **Konfigurera SMTP.** WordPress standardutskick hamnar ofta i skräppost. Använd t.ex. WP Mail SMTP eller FluentSMTP.
+7. **Avsändare:** fyll i *Avsändare för all e-post från sajten* under *Inställningar → Rekryteringsportalen*, t.ex. `info@rekryteringsportalen.se`. Då skickas alla mejl från sajten – även WordPress egna och Contact Form 7 – från den adressen.
+8. **Konfigurera SMTP.** WordPress standardutskick hamnar ofta i skräppost. Använd t.ex. WP Mail SMTP eller FluentSMTP.
 
 ### Demodata
 

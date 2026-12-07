@@ -2,6 +2,9 @@
 
 ## Rekryteringsportalen Core
 
+### 1.5.0
+- Ny inställning **Avsändare för all e-post från sajten** (och avsändarnamn) under *Inställningar → Rekryteringsportalen*. När den är ifylld skickas alla mejl – WordPress, Rekryteringsportalen och formulärplugin som Contact Form 7 – från den adressen.
+
 ### 1.4.0
 - **Lägg till ditt företag gratis.** Ny sida `/lagg-till-foretag/` (shortcode `[rp_anmal_foretag]`) där rekryteringsföretag som saknas kan anmäla sig själva:
   - Företaget sparas som *Väntar på granskning* med källan "anmälan". Admin får ett mejl och kontaktpersonen en bekräftelse.

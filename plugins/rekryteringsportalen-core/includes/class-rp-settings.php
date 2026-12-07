@@ -31,6 +31,8 @@ final class RP_Settings {
 			'krav_epost'         => 0,
 			'lyft_sponsrade'     => 1,
 			'omdomen_per_timme'  => 3,
+			'avsandare_epost'    => '',
+			'avsandare_namn'     => '',
 		);
 	}
 
@@ -53,6 +55,14 @@ final class RP_Settings {
 	public static function get( string $key ) {
 		$all = self::all();
 		return $all[ $key ] ?? null;
+	}
+
+	/**
+	 * Sender address for all e-mail from the site, or '' to keep WordPress' default.
+	 */
+	public static function sender_email(): string {
+		$email = (string) self::get( 'avsandare_epost' );
+		return is_email( $email ) ? $email : '';
 	}
 
 	/**

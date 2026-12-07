@@ -63,6 +63,8 @@ final class RP_Admin_Settings {
 			'krav_epost'         => empty( $input['krav_epost'] ) ? 0 : 1,
 			'lyft_sponsrade'     => empty( $input['lyft_sponsrade'] ) ? 0 : 1,
 			'omdomen_per_timme'  => max( 1, min( 100, absint( $input['omdomen_per_timme'] ?? $d['omdomen_per_timme'] ) ) ),
+			'avsandare_epost'    => sanitize_email( (string) ( $input['avsandare_epost'] ?? '' ) ),
+			'avsandare_namn'     => sanitize_text_field( (string) ( $input['avsandare_namn'] ?? '' ) ),
 		);
 	}
 
@@ -109,6 +111,8 @@ final class RP_Admin_Settings {
 				<table class="form-table"><tbody>
 					<tr><th><label for="rp-max">Max mottagare per lead</label></th><td><input id="rp-max" type="number" min="1" max="20" name="<?php echo esc_attr( $name( 'max_lead_mottagare' ) ); ?>" value="<?php echo (int) $s['max_lead_mottagare']; ?>" class="small-text"></td></tr>
 					<tr><th><label for="rp-mail">E-post för notiser</label></th><td><input id="rp-mail" type="email" class="regular-text" name="<?php echo esc_attr( $name( 'notis_epost' ) ); ?>" value="<?php echo esc_attr( $s['notis_epost'] ); ?>" placeholder="<?php echo esc_attr( (string) get_option( 'admin_email' ) ); ?>"><p class="description">Nya omdömen, rapporter, leads och beställningar. Tomt = webbplatsens admin-e-post.</p></td></tr>
+					<tr><th><label for="rp-from">Avsändare för all e-post från sajten</label></th><td><input id="rp-from" type="email" class="regular-text" name="<?php echo esc_attr( $name( 'avsandare_epost' ) ); ?>" value="<?php echo esc_attr( $s['avsandare_epost'] ); ?>" placeholder="info@<?php echo esc_attr( (string) preg_replace( '/^www\./', '', (string) wp_parse_url( home_url(), PHP_URL_HOST ) ) ); ?>"><p class="description">Gäller alla mejl: WordPress, Rekryteringsportalen och formulär (t.ex. Contact Form 7). Tomt = WordPress standard (wordpress@domänen). Adressen bör finnas som riktig brevlåda och domänen ha SPF/DKIM.</p></td></tr>
+					<tr><th><label for="rp-from-name">Avsändarnamn</label></th><td><input id="rp-from-name" type="text" class="regular-text" name="<?php echo esc_attr( $name( 'avsandare_namn' ) ); ?>" value="<?php echo esc_attr( $s['avsandare_namn'] ); ?>" placeholder="<?php echo esc_attr( (string) get_bloginfo( 'name' ) ); ?>"><p class="description">Tomt = webbplatsens namn.</p></td></tr>
 				</tbody></table>
 				<?php submit_button(); ?>
 			</form>

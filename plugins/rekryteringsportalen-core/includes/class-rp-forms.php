@@ -43,7 +43,33 @@ final class RP_Forms {
 	 * Hooks.
 	 */
 	public static function init(): void {
-		// Nothing global yet; kept for symmetry and future hooks.
+		// One sender for all e-mail from the site (WordPress, this plugin, Contact Form 7 …).
+		// Priority 20 so it also overrides senders that other plugins set in their own headers.
+		add_filter( 'wp_mail_from', array( self::class, 'mail_from' ), 20 );
+		add_filter( 'wp_mail_from_name', array( self::class, 'mail_from_name' ), 20 );
+	}
+
+	/**
+	 * Sender address.
+	 *
+	 * @param string $from Current sender.
+	 */
+	public static function mail_from( $from ): string {
+		$sender = RP_Settings::sender_email();
+		return '' !== $sender ? $sender : (string) $from;
+	}
+
+	/**
+	 * Sender name (only when a sender address is configured).
+	 *
+	 * @param string $name Current sender name.
+	 */
+	public static function mail_from_name( $name ): string {
+		if ( '' === RP_Settings::sender_email() ) {
+			return (string) $name;
+		}
+		$custom = trim( (string) RP_Settings::get( 'avsandare_namn' ) );
+		return '' !== $custom ? $custom : wp_specialchars_decode( (string) get_bloginfo( 'name' ), ENT_QUOTES );
 	}
 
 	/**
