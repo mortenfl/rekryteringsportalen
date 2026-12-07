@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RP_THEME_VERSION', '1.3.0' );
+define( 'RP_THEME_VERSION', '1.3.1' );
 
 /**
  * Whether the companion plugin is active.
@@ -260,6 +260,19 @@ function rp_icon( string $name ): string {
 		return '';
 	}
 	return '<svg class="rp-icon rp-icon--' . esc_attr( $name ) . '" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">' . $paths[ $name ] . '</svg>';
+}
+
+/**
+ * Logo mark (blue square with R and a gold star) as inline SVG. Each call gets a unique gradient id
+ * so the mark can appear several times on a page.
+ */
+function rp_logo_mark(): string {
+	static $svg = null;
+	if ( null === $svg ) {
+		$file = get_template_directory() . '/assets/img/logo-mark.svg';
+		$svg  = is_readable( $file ) ? (string) file_get_contents( $file ) : ''; // phpcs:ignore WordPress.WP.AlternativeFunctions.file_get_contents_file_get_contents -- local theme file.
+	}
+	return str_replace( 'rp-mark-bg', 'rp-mark-bg-' . wp_unique_id(), $svg );
 }
 
 /**

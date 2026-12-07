@@ -56,6 +56,9 @@
 
 ## Tema Rekryteringsportalen
 
+### 1.3.1
+- Logotypen i sidhuvud och sidfot har R med guldstjärna, samma symbol som faviconen (inline-SVG, `assets/img/logo-mark.svg`, genereras med `bin/make-logo-mark.py`).
+
 ### 1.3.0
 - Favicon och appikoner (blå ruta med vitt R och guldstjärna): `favicon.ico` (16–256 px), 32 px, 180 px (Apple) och 512 px. Används automatiskt tills en egen webbplatsikon väljs under *Utseende → Anpassa*. Ikonen kan genereras om med `bin/make-icon.py`.
 

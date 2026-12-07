@@ -14,7 +14,7 @@ $rp_url = static function ( string $slug ): string {
 <footer class="site-footer">
 	<div class="container site-footer__grid">
 		<div class="site-footer__about">
-			<p class="site-footer__brand"><?php bloginfo( 'name' ); ?></p>
+			<p class="site-footer__brand"><span class="site-brand__mark" aria-hidden="true"><?php echo rp_logo_mark(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG from the theme. ?></span><?php bloginfo( 'name' ); ?></p>
 			<p><?php esc_html_e( 'Jämför Sveriges rekryteringsföretag. Se betyg och omdömen från kandidater och kunder, vilka tjänster de erbjuder och vilka jobb de har ute.', 'rekryteringsportalen' ); ?></p>
 			<p class="site-footer__disclaimer"><?php esc_html_e( 'Placering i topplistor och betyg kan aldrig köpas. Annonsörer märks tydligt.', 'rekryteringsportalen' ); ?></p>
 		</div>

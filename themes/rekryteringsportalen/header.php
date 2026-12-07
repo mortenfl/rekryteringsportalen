@@ -24,7 +24,7 @@
 				<?php the_custom_logo(); ?>
 			<?php else : ?>
 				<a class="site-brand__name" href="<?php echo esc_url( home_url( '/' ) ); ?>" rel="home">
-					<span class="site-brand__mark" aria-hidden="true">R</span>
+					<span class="site-brand__mark" aria-hidden="true"><?php echo rp_logo_mark(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- static SVG from the theme. ?></span>
 					<span><?php bloginfo( 'name' ); ?></span>
 				</a>
 			<?php endif; ?>

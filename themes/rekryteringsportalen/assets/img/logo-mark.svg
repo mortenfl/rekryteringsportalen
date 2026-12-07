@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-hidden="true" focusable="false">
+<defs><linearGradient id="rp-mark-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E4E8C"/><stop offset="1" stop-color="#153A69"/></linearGradient></defs>
+<rect width="100" height="100" rx="22" fill="url(#rp-mark-bg)"/>
+<path fill="#fff" transform="translate(21.42 74.00) scale(0.03490 -0.03490)" d="M116 0H469V513H661L934 0H1321L1010 569C1175 643 1269 789 1269 995C1269 1299 1062 1490 726 1490H116ZM469 792V1204H651C817 1204 903 1134 903 995C903 856 817 792 652 792Z"/>
+<polygon fill="#153A69" points="76.50,52.00 82.45,66.31 97.90,67.55 86.13,77.63 89.73,92.70 76.50,84.62 63.27,92.70 66.87,77.63 55.10,67.55 70.55,66.31"/>
+<polygon fill="#F5A623" points="76.50,55.50 81.53,67.58 94.57,68.63 84.63,77.14 87.67,89.87 76.50,83.05 65.33,89.87 68.37,77.14 58.43,68.63 71.47,67.58"/>
+</svg>
