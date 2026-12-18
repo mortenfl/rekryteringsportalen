@@ -12,7 +12,6 @@ while ( have_posts() ) :
 	<article <?php post_class( 'container container--narrow' ); ?>>
 		<header class="page-header">
 			<h1 class="page-title"><?php the_title(); ?></h1>
-			<p class="post-card__meta"><?php echo esc_html( get_the_date() ); ?></p>
 		</header>
 		<?php if ( has_post_thumbnail() ) : ?>
 			<?php the_post_thumbnail( 'large', array( 'class' => 'entry-image' ) ); ?>

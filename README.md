@@ -120,7 +120,7 @@ CSV-filen får använda semikolon, komma eller tab som avgränsare, och Excel-fi
 | `orgnr` | 559999-0001 |
 | `webbplats` | exempel.se |
 | `logo_url` | https://…/logo.png (laddas ner till mediabiblioteket) |
-| `kort_beskrivning` | max 300 tecken |
+| `kort_beskrivning` | max 450 tecken |
 | `beskrivning` | HTML tillåten |
 | `epost`, `telefon`, `adress`, `ort`, `linkedin` | |
 | `antal_anstallda`, `grundat` | 10–49, 2010 |

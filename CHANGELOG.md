@@ -2,6 +2,9 @@
 
 ## Rekryteringsportalen Core
 
+### 1.5.1
+- Den korta beskrivningen ("Om företaget") rymmer nu 450 tecken i stället för 300 (50 % mer). Gäller redigeringsvyn, formuläret Lägg till företag och importen. Textfälten är också högre.
+
 ### 1.5.0
 - Ny inställning **Avsändare för all e-post från sajten** (och avsändarnamn) under *Inställningar → Rekryteringsportalen*. När den är ifylld skickas alla mejl – WordPress, Rekryteringsportalen och formulärplugin som Contact Form 7 – från den adressen.
 
@@ -45,6 +48,9 @@
 
 ## Rekryteringsportalen XLS-import
 
+### 1.2.1
+- Importmallen (.xls) anger nu max 450 tecken för `kort_beskrivning`. Kräver Core 1.5.1 för att 450 tecken ska sparas.
+
 ### 1.2.0
 - Tog bort `Requires Plugins: rekryteringsportalen-core`. Det låste kärnpluginet så att det inte gick att inaktivera så länge XLS-importen var aktiv. Utan Core visar XLS-importen i stället ett meddelande i admin och gör ingenting.
 
@@ -55,6 +61,9 @@
 - Första versionen: import från `.xlsx`, `.xlsm` och `.xls`.
 
 ## Tema Rekryteringsportalen
+
+### 1.3.2
+- Publiceringsdatum visas inte längre på blogginlägg, varken i blogglistan eller på inläggssidan.
 
 ### 1.3.1
 - Logotypen i sidhuvud och sidfot har R med guldstjärna, samma symbol som faviconen (inline-SVG, `assets/img/logo-mark.svg`, genereras med `bin/make-logo-mark.py`).

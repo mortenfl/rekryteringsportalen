@@ -125,7 +125,7 @@ final class RP_Listings {
 			. '<p class="rp-field"><label for="rp-l-ort">Ort (huvudkontor)</label><input id="rp-l-ort" name="rp_l_ort" type="text" maxlength="80"></p>'
 			. '<p class="rp-field"><label for="rp-l-epost-f">E-post till företaget</label><input id="rp-l-epost-f" name="rp_l_foretag_epost" type="email" placeholder="info@foretaget.se"><span class="rp-field__help">Visas på företagssidan.</span></p>'
 			. '<p class="rp-field"><label for="rp-l-telefon">Telefon</label><input id="rp-l-telefon" name="rp_l_telefon" type="tel"><span class="rp-field__help">Visas på företagssidan.</span></p>'
-			. '<p class="rp-field rp-field--wide"><label for="rp-l-beskrivning">Kort beskrivning *</label><textarea id="rp-l-beskrivning" name="rp_l_beskrivning" rows="3" required minlength="30" maxlength="300" placeholder="Vad ni är specialiserade på och vilka ni hjälper (max 300 tecken)."></textarea></p>'
+			. '<p class="rp-field rp-field--wide"><label for="rp-l-beskrivning">Kort beskrivning *</label><textarea id="rp-l-beskrivning" name="rp_l_beskrivning" rows="5" required minlength="30" maxlength="' . RP_Post_Types::SHORT_MAX . '" placeholder="Vad ni är specialiserade på och vilka ni hjälper (max ' . RP_Post_Types::SHORT_MAX . ' tecken)."></textarea></p>'
 			. '</div>'
 			. '<fieldset class="rp-field rp-field--wide"><legend>Tjänster</legend>' . $checkboxes( $services, 'rp_l_tjanster' ) . '</fieldset>'
 			. '<fieldset class="rp-field rp-field--wide"><legend>Branscher ni rekryterar inom</legend>' . $checkboxes( $industries, 'rp_l_branscher' ) . '</fieldset>'
@@ -158,7 +158,7 @@ final class RP_Listings {
 			'ort'              => RP_Forms::post( 'rp_l_ort' ),
 			'epost'            => sanitize_email( RP_Forms::post( 'rp_l_foretag_epost' ) ),
 			'telefon'          => RP_Forms::post( 'rp_l_telefon' ),
-			'kort_beskrivning' => RP_Forms::post( 'rp_l_beskrivning', true ),
+			'kort_beskrivning' => mb_substr( RP_Forms::post( 'rp_l_beskrivning', true ), 0, RP_Post_Types::SHORT_MAX ),
 			'tjanster'         => $list( 'rp_l_tjanster' ),
 			'branscher'        => $list( 'rp_l_branscher' ),
 			'regioner'         => $list( 'rp_l_regioner' ),

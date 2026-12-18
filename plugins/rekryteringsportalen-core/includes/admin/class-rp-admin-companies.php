@@ -205,7 +205,7 @@ final class RP_Admin_Companies {
 		echo '<tr><th><label for="' . esc_attr( $id ) . '">' . esc_html( $field['label'] ) . '</label></th><td>';
 		switch ( $field['type'] ) {
 			case 'textarea':
-				echo '<textarea class="large-text" rows="3" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '"' . ( 'kort_beskrivning' === $key ? ' maxlength="300"' : '' ) . '>' . esc_textarea( (string) $value ) . '</textarea>';
+				echo '<textarea class="large-text" rows="' . ( 'kort_beskrivning' === $key ? '5' : '3' ) . '" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '"' . ( 'kort_beskrivning' === $key ? ' maxlength="' . (int) RP_Post_Types::SHORT_MAX . '"' : '' ) . '>' . esc_textarea( (string) $value ) . '</textarea>';
 				break;
 			case 'lines':
 				echo '<textarea class="large-text code" rows="4" id="' . esc_attr( $id ) . '" name="' . esc_attr( $name ) . '">' . esc_textarea( (string) $value ) . '</textarea>';
@@ -304,7 +304,7 @@ final class RP_Admin_Companies {
 					$value = RP_Importer::sanitize_field( $field['type'], $raw );
 				}
 				if ( 'kort_beskrivning' === $key ) {
-					$value = mb_substr( $value, 0, 300 );
+					$value = mb_substr( $value, 0, RP_Post_Types::SHORT_MAX );
 				}
 				update_post_meta( $post_id, $field['meta'], $value );
 			}

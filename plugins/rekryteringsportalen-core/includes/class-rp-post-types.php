@@ -25,6 +25,11 @@ final class RP_Post_Types {
 	public const STATUS_EXPIRED = 'utgangen';
 
 	/**
+	 * Max length of the short company description ("Om företaget").
+	 */
+	public const SHORT_MAX = 450;
+
+	/**
 	 * Hooks.
 	 */
 	public static function init(): void {
@@ -218,7 +223,7 @@ final class RP_Post_Types {
 				'group' => 'bas',
 			),
 			'kort_beskrivning' => array(
-				'label' => 'Kort beskrivning (max 300 tecken)',
+				'label' => 'Kort beskrivning (max ' . self::SHORT_MAX . ' tecken)',
 				'type'  => 'textarea',
 				'meta'  => 'rp_kort_beskrivning',
 				'group' => 'bas',

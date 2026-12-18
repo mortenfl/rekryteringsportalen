@@ -568,7 +568,7 @@ final class RP_Importer {
 				$value = RP_Normalizer::orgnr( $value ) ? RP_Normalizer::orgnr( $value ) : $value;
 			}
 			if ( 'kort_beskrivning' === $key ) {
-				$value = mb_substr( $value, 0, 300 );
+				$value = mb_substr( $value, 0, RP_Post_Types::SHORT_MAX );
 			}
 			update_post_meta( $id, $field['meta'], $value );
 		}

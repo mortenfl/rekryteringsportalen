@@ -1,7 +1,7 @@
 === Rekryteringsportalen XLS-import ===
 Requires at least: 6.6
 Requires PHP: 8.1
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 License: GPLv2 or later
 
 Importera rekryteringsföretag från Excel-filer (.xlsx, .xlsm, .xls).
