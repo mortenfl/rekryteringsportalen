@@ -15,16 +15,7 @@ if ( ! rp_theme_core_active() ) {
 	return;
 }
 
-$rp_company_count = (int) wp_count_posts( RP_Post_Types::COMPANY )->publish;
-$rp_job_count     = (int) wp_count_posts( RP_Post_Types::JOB )->publish;
-$rp_review_count  = (int) get_comments(
-	array(
-		'type'   => RP_Ratings::TYPE,
-		'status' => 'approve',
-		'count'  => true,
-	)
-);
-$rp_services      = get_terms(
+$rp_services = get_terms(
 	array(
 		'taxonomy'   => RP_Post_Types::TAX_SERVICE,
 		'hide_empty' => true,
@@ -33,21 +24,21 @@ $rp_services      = get_terms(
 		'order'      => 'DESC',
 	)
 );
-$rp_newest        = get_posts(
+$rp_newest   = get_posts(
 	array(
 		'post_type'      => RP_Post_Types::COMPANY,
 		'posts_per_page' => 6,
 		'no_found_rows'  => true,
 	)
 );
-$rp_jobs          = get_posts(
+$rp_jobs     = get_posts(
 	array(
 		'post_type'      => RP_Post_Types::JOB,
 		'posts_per_page' => 6,
 		'no_found_rows'  => true,
 	)
 );
-$rp_reviews       = RP_Ratings::latest( 6 );
+$rp_reviews  = RP_Ratings::latest( 6 );
 ?>
 <section class="hero">
 	<div class="container hero__inner">
@@ -66,11 +57,6 @@ $rp_reviews       = RP_Ratings::latest( 6 );
 				<?php endforeach; ?>
 			</ul>
 		<?php endif; ?>
-		<dl class="hero__stats">
-			<div><dt><?php esc_html_e( 'Rekryteringsföretag', 'rekryteringsportalen' ); ?></dt><dd><?php echo esc_html( number_format_i18n( $rp_company_count ) ); ?></dd></div>
-			<div><dt><?php esc_html_e( 'Omdömen', 'rekryteringsportalen' ); ?></dt><dd><?php echo esc_html( number_format_i18n( $rp_review_count ) ); ?></dd></div>
-			<div><dt><?php esc_html_e( 'Lediga jobb', 'rekryteringsportalen' ); ?></dt><dd><?php echo esc_html( number_format_i18n( $rp_job_count ) ); ?></dd></div>
-		</dl>
 	</div>
 </section>
 

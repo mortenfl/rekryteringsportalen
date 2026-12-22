@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'RP_THEME_VERSION', '1.4.0' );
+define( 'RP_THEME_VERSION', '1.4.1' );
 
 /**
  * Whether the companion plugin is active.

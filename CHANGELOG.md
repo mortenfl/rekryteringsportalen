@@ -67,6 +67,9 @@
 
 ## Tema Rekryteringsportalen
 
+### 1.4.1
+- Raden med antal företag, omdömen och jobb under sökfältet på startsidan är borttagen.
+
 ### 1.4.0
 - Sidan För företag visar tre paketkort (Gratis, Paket 2, Paket 3) och jämförelsetabellen har kolumnerna Paket 1–3.
 
