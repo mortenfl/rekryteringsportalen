@@ -26,7 +26,7 @@ final class RP_Settings {
 			'pris_paket1'        => '2 495',
 			'pris_paket2'        => '4 995',
 			'beskrivning_paket1' => 'En utökad företagspresentation med bilder, video, team, kundcase, kontaktformulär och möjlighet att svara på omdömen.',
-			'beskrivning_paket2' => 'Allt i paket 1, plus förfrågningar (leads) från företag som ska rekrytera inom er bransch och region.',
+			'beskrivning_paket2' => 'Allt i paket 2, plus förfrågningar (leads) från företag som ska rekrytera inom er bransch och region.',
 			'notis_epost'        => '',
 			'krav_epost'         => 0,
 			'lyft_sponsrade'     => 1,

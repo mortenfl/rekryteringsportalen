@@ -71,7 +71,7 @@ final class RP_Admin_Companies {
 		add_meta_box( 'rp-logo', 'Logotyp', array( self::class, 'box_logo' ), RP_Post_Types::COMPANY, 'side' );
 		add_meta_box( 'rp-betyg', 'Betyg', array( self::class, 'box_rating' ), RP_Post_Types::COMPANY, 'side' );
 		add_meta_box( 'rp-uppgifter', 'Företagsuppgifter', array( self::class, 'box_details' ), RP_Post_Types::COMPANY, 'normal', 'high' );
-		add_meta_box( 'rp-utokad', 'Utökad presentation (Paket 1 och 2)', array( self::class, 'box_extended' ), RP_Post_Types::COMPANY, 'normal' );
+		add_meta_box( 'rp-utokad', 'Utökad presentation (Paket 2 och 3)', array( self::class, 'box_extended' ), RP_Post_Types::COMPANY, 'normal' );
 	}
 
 	/**
@@ -95,7 +95,7 @@ final class RP_Admin_Companies {
 		}
 		echo '</fieldset>';
 		printf(
-			'<p><label for="rp-paket-till"><strong>Giltigt till</strong> (valfritt)</label><br><input type="date" id="rp-paket-till" name="rp_paket_giltigt_till" value="%s"></p><p class="description">Efter detta datum återgår företaget automatiskt till Inget paket.</p>',
+			'<p><label for="rp-paket-till"><strong>Giltigt till</strong> (valfritt)</label><br><input type="date" id="rp-paket-till" name="rp_paket_giltigt_till" value="%s"></p><p class="description">Efter detta datum återgår företaget automatiskt till Paket 1 – Gratis.</p>',
 			esc_attr( $until )
 		);
 		$leads = (int) get_post_meta( $post->ID, 'rp_antal_leads', true );
@@ -104,7 +104,7 @@ final class RP_Admin_Companies {
 			echo '<p>' . esc_html( sprintf( 'Har fått %d leads.', $leads ) ) . '</p>';
 		}
 		if ( RP_Packages::get( $post->ID ) !== $paket ) {
-			echo '<p class="rp-warning">Paketet har gått ut och visas som Inget paket.</p>';
+			echo '<p class="rp-warning">Paketet har gått ut och visas som Paket 1 – Gratis.</p>';
 		}
 	}
 
@@ -180,7 +180,7 @@ final class RP_Admin_Companies {
 	 */
 	public static function box_extended( WP_Post $post ): void {
 		if ( ! RP_Packages::has_extended( $post->ID ) ) {
-			echo '<p class="rp-notice-inline">Dessa fält visas bara publikt när företaget har Paket 1 eller 2. Den långa beskrivningen skrivs i redigeraren ovan.</p>';
+			echo '<p class="rp-notice-inline">Dessa fält visas bara publikt när företaget har Paket 2 eller 3. Den långa beskrivningen skrivs i redigeraren ovan.</p>';
 		}
 		echo '<table class="form-table rp-fields"><tbody>';
 		foreach ( RP_Post_Types::company_fields() as $key => $field ) {

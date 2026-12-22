@@ -101,10 +101,10 @@ final class RP_Admin_Settings {
 				</tbody></table>
 				<h2>Paket</h2>
 				<table class="form-table"><tbody>
-					<tr><th><label for="rp-p1">Pris Paket 1 (kr/mån)</label></th><td><input id="rp-p1" name="<?php echo esc_attr( $name( 'pris_paket1' ) ); ?>" value="<?php echo esc_attr( $s['pris_paket1'] ); ?>"></td></tr>
-					<tr><th><label for="rp-d1">Beskrivning Paket 1</label></th><td><textarea id="rp-d1" class="large-text" rows="2" name="<?php echo esc_attr( $name( 'beskrivning_paket1' ) ); ?>"><?php echo esc_textarea( $s['beskrivning_paket1'] ); ?></textarea></td></tr>
-					<tr><th><label for="rp-p2">Pris Paket 2 (kr/mån)</label></th><td><input id="rp-p2" name="<?php echo esc_attr( $name( 'pris_paket2' ) ); ?>" value="<?php echo esc_attr( $s['pris_paket2'] ); ?>"></td></tr>
-					<tr><th><label for="rp-d2">Beskrivning Paket 2</label></th><td><textarea id="rp-d2" class="large-text" rows="2" name="<?php echo esc_attr( $name( 'beskrivning_paket2' ) ); ?>"><?php echo esc_textarea( $s['beskrivning_paket2'] ); ?></textarea></td></tr>
+					<tr><th><label for="rp-p1">Pris Paket 2 – Utökad presentation (kr/mån)</label></th><td><input id="rp-p1" name="<?php echo esc_attr( $name( 'pris_paket1' ) ); ?>" value="<?php echo esc_attr( $s['pris_paket1'] ); ?>"></td></tr>
+					<tr><th><label for="rp-d1">Beskrivning Paket 2</label></th><td><textarea id="rp-d1" class="large-text" rows="2" name="<?php echo esc_attr( $name( 'beskrivning_paket1' ) ); ?>"><?php echo esc_textarea( $s['beskrivning_paket1'] ); ?></textarea></td></tr>
+					<tr><th><label for="rp-p2">Pris Paket 3 – Leads (kr/mån)</label></th><td><input id="rp-p2" name="<?php echo esc_attr( $name( 'pris_paket2' ) ); ?>" value="<?php echo esc_attr( $s['pris_paket2'] ); ?>"></td></tr>
+					<tr><th><label for="rp-d2">Beskrivning Paket 3</label></th><td><textarea id="rp-d2" class="large-text" rows="2" name="<?php echo esc_attr( $name( 'beskrivning_paket2' ) ); ?>"><?php echo esc_textarea( $s['beskrivning_paket2'] ); ?></textarea></td></tr>
 					<tr><th>Företagslistan</th><td><label><input type="checkbox" name="<?php echo esc_attr( $name( 'lyft_sponsrade' ) ); ?>" value="1" <?php checked( $s['lyft_sponsrade'] ); ?>> Visa företag med paket först i standardsorteringen (märks "Annons"). Påverkar aldrig topplistorna.</label></td></tr>
 				</tbody></table>
 				<h2>Leads och notiser</h2>

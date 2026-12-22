@@ -222,7 +222,7 @@ final class RP_Orders {
 		foreach ( self::statuses() as $k => $label ) {
 			echo '<option value="' . esc_attr( $k ) . '" ' . selected( $status, $k, false ) . '>' . esc_html( $label ) . '</option>';
 		}
-		echo '</select><p class="description">När status sätts till <strong>Aktiv</strong> aktiveras paketet automatiskt på det kopplade företaget. <strong>Avslutad</strong> återställer till Inget paket.</p></td></tr>';
+		echo '</select><p class="description">När status sätts till <strong>Aktiv</strong> aktiveras paketet automatiskt på det kopplade företaget. <strong>Avslutad</strong> återställer till Paket 1 – Gratis.</p></td></tr>';
 		echo '<tr><th><label for="rp-order-company">Kopplat företag</label></th><td>';
 		echo self::company_dropdown( 'rp_order_foretag_id', $company, 'rp-order-company' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped
 		echo '</td></tr>';

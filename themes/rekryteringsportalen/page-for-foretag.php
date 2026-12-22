@@ -1,6 +1,6 @@
 <?php
 /**
- * Sales page for recruitment companies: two packages, comparison, FAQ and order form.
+ * Sales page for recruitment companies: three packages (free + two paid), comparison, FAQ and order form.
  *
  * @package Rekryteringsportalen
  */
@@ -28,10 +28,10 @@ $rp_rows = array(
 );
 $rp_faq  = array(
 	'Kan vi köpa en bättre placering i topplistorna?' => 'Nej. Topplistorna och betygen bygger enbart på omdömen. Annonspaket ger en bättre presentation och synlighet, men påverkar aldrig betyget eller placeringen i topplistorna.',
-	'Kan vi ta bort negativa omdömen?'                => 'Nej, men med ett paket kan ni svara publikt på omdömen. Omdömen som bryter mot våra riktlinjer kan rapporteras och granskas av oss.',
-	'Hur fungerar leads?'                             => sprintf( 'Företag som ska rekrytera beskriver sitt behov. Förfrågan skickas till max %d rekryteringsföretag med Paket 2 som matchar bransch och region. Leads fördelas rättvist mellan partners.', (int) $rp_s['max_lead_mottagare'] ),
-	'Vad är bindningstiden?'                          => 'Paketen löper månadsvis. Kontakta oss för årsavtal.',
-	'Vårt företag finns inte på sajten – vad gör vi?' => 'Fyll i formuläret så lägger vi upp er och aktiverar paketet.',
+	'Kan vi ta bort negativa omdömen?'                => 'Nej, men med Paket 2 eller 3 kan ni svara publikt på omdömen. Omdömen som bryter mot våra riktlinjer kan rapporteras och granskas av oss.',
+	'Hur fungerar leads?'                             => sprintf( 'Företag som ska rekrytera beskriver sitt behov. Förfrågan skickas till max %d rekryteringsföretag med Paket 3 som matchar bransch och region. Leads fördelas rättvist mellan partners.', (int) $rp_s['max_lead_mottagare'] ),
+	'Vad är bindningstiden?'                          => 'Paket 1 är gratis och har ingen bindningstid. Paket 2 och 3 löper månadsvis. Kontakta oss för årsavtal.',
+	'Vårt företag finns inte på sajten – vad gör vi?' => 'Paket 1 är gratis: lägg till ert företag via formuläret Lägg till företag. Vill ni ha Paket 2 eller 3 direkt, fyll i beställningsformuläret så lägger vi upp er och aktiverar paketet.',
 );
 $rp_yes  = '<span class="cmp-yes">' . rp_icon( 'check' ) . '<span class="screen-reader-text">Ingår</span></span>';
 $rp_no   = '<span class="cmp-no" aria-hidden="true">–</span><span class="screen-reader-text">Ingår inte</span>';
@@ -54,7 +54,7 @@ while ( have_posts() ) :
 			<h2><?php esc_html_e( 'Jämför paketen', 'rekryteringsportalen' ); ?></h2>
 			<div class="table-scroll">
 				<table class="compare-table">
-					<thead><tr><th scope="col"><?php esc_html_e( 'Funktion', 'rekryteringsportalen' ); ?></th><th scope="col"><?php esc_html_e( 'Gratis', 'rekryteringsportalen' ); ?></th><th scope="col">Paket 1</th><th scope="col">Paket 2</th></tr></thead>
+					<thead><tr><th scope="col"><?php esc_html_e( 'Funktion', 'rekryteringsportalen' ); ?></th><th scope="col">Paket 1<br><small><?php esc_html_e( 'Gratis', 'rekryteringsportalen' ); ?></small></th><th scope="col">Paket 2</th><th scope="col">Paket 3</th></tr></thead>
 					<tbody>
 						<?php foreach ( $rp_rows as $rp_row ) : ?>
 							<tr>

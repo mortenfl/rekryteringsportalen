@@ -30,9 +30,9 @@ final class RP_Packages {
 	 */
 	public static function labels(): array {
 		return array(
-			self::NONE     => 'Inget paket',
-			self::EXTENDED => 'Paket 1 – Utökad presentation',
-			self::LEADS    => 'Paket 2 – Leads',
+			self::NONE     => 'Paket 1 – Gratis',
+			self::EXTENDED => 'Paket 2 – Utökad presentation',
+			self::LEADS    => 'Paket 3 – Leads',
 		);
 	}
 
@@ -43,9 +43,9 @@ final class RP_Packages {
 	 */
 	public static function short_labels(): array {
 		return array(
-			self::NONE     => 'Inget',
-			self::EXTENDED => 'Paket 1',
-			self::LEADS    => 'Paket 2',
+			self::NONE     => 'Gratis',
+			self::EXTENDED => 'Paket 2',
+			self::LEADS    => 'Paket 3',
 		);
 	}
 

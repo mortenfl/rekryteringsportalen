@@ -252,7 +252,7 @@ final class RP_Leads {
 			$body  = '<p>Hej ' . esc_html( get_the_title( $company_id ) ) . '!</p>'
 				. '<p>Ett företag som ska rekrytera har skickat en förfrågan via ' . esc_html( get_bloginfo( 'name' ) ) . ' och matchar er profil. Kontakta dem gärna direkt.</p>'
 				. '<table style="border-collapse:collapse;margin:16px 0">' . $rows . '</table>'
-				. '<p style="color:#6b7785;font-size:13px">Förfrågan har skickats till max ' . (int) RP_Settings::get( 'max_lead_mottagare' ) . ' rekryteringsföretag. Ni får leads eftersom ni har Paket 2.</p>';
+				. '<p style="color:#6b7785;font-size:13px">Förfrågan har skickats till max ' . (int) RP_Settings::get( 'max_lead_mottagare' ) . ' rekryteringsföretag. Ni får leads eftersom ni har Paket 3.</p>';
 			$sent  = RP_Forms::mail( $email, 'Nytt rekryteringsuppdrag: ' . get_the_title( $lead_id ), $body, (string) get_post_meta( $lead_id, 'rp_lead_epost', true ) );
 			$log[] = array(
 				'foretag' => $company_id,
@@ -314,7 +314,7 @@ final class RP_Leads {
 	public static function box_log( WP_Post $post ): void {
 		$log = get_post_meta( $post->ID, 'rp_lead_logg', true );
 		if ( ! is_array( $log ) || ! $log ) {
-			echo '<p>Inte skickat till något företag ännu (inga matchande företag med Paket 2).</p>';
+			echo '<p>Inte skickat till något företag ännu (inga matchande företag med Paket 3).</p>';
 			return;
 		}
 		echo '<table class="widefat striped"><thead><tr><th>Företag</th><th>E-post</th><th>Tid</th><th>Status</th></tr></thead><tbody>';

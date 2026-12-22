@@ -494,26 +494,44 @@ if ( ! function_exists( 'rp_video_embed' ) ) {
 
 if ( ! function_exists( 'rp_package_cards' ) ) {
 	/**
-	 * The two package cards for the sales page.
+	 * The three package cards for the sales page: Paket 1 (free), Paket 2 and Paket 3.
 	 */
 	function rp_package_cards(): string {
-		$s        = RP_Settings::all();
-		$features = array(
-			RP_Packages::EXTENDED => array( 'Lång presentation med bilder och formatering', 'Omslagsbild och bildgalleri', 'Video', 'Team och kontaktpersoner med foto', 'Kundcase och referenser', 'Svara publikt på omdömen', 'Kontaktformulär direkt till er', 'Inga konkurrenter på er sida', 'Markering som Utvald partner' ),
-			RP_Packages::LEADS    => array( 'Allt i Paket 1', 'Förfrågningar från företag som ska rekrytera', 'Matchas på er bransch och region', 'Max ' . (int) $s['max_lead_mottagare'] . ' rekryteringsföretag per förfrågan', 'Rättvis fördelning mellan partners', 'Leads direkt till er inkorg' ),
+		$s     = RP_Settings::all();
+		$cards = array(
+			RP_Packages::NONE     => array(
+				'price'    => '0',
+				'desc'     => 'Kom med på Rekryteringsportalen utan kostnad och låt kandidater och kunder betygsätta er.',
+				'features' => array( 'Grundpresentation med kontaktuppgifter', 'Tjänster, branscher och regioner', 'Visas i listor, topplistor och sök', 'Lediga jobb', 'Omdömen från kandidater och kunder', 'Ingen bindningstid' ),
+				'url'      => rp_page_url( 'lagg-till-foretag' ),
+				'button'   => 'Lägg till ert företag gratis',
+			),
+			RP_Packages::EXTENDED => array(
+				'price'    => (string) $s['pris_paket1'],
+				'desc'     => (string) $s['beskrivning_paket1'],
+				'features' => array( 'Allt i Paket 1', 'Lång presentation med bilder och formatering', 'Omslagsbild och bildgalleri', 'Video', 'Team och kontaktpersoner med foto', 'Kundcase och referenser', 'Svara publikt på omdömen', 'Kontaktformulär direkt till er', 'Inga konkurrenter på er sida', 'Markering som Utvald partner' ),
+			),
+			RP_Packages::LEADS    => array(
+				'price'    => (string) $s['pris_paket2'],
+				'desc'     => (string) $s['beskrivning_paket2'],
+				'features' => array( 'Allt i Paket 2', 'Förfrågningar från företag som ska rekrytera', 'Matchas på er bransch och region', 'Max ' . (int) $s['max_lead_mottagare'] . ' rekryteringsföretag per förfrågan', 'Rättvis fördelning mellan partners', 'Leads direkt till er inkorg' ),
+			),
 		);
-		$html     = '<div class="rp-packages">';
-		foreach ( $features as $paket => $list ) {
+		$html  = '<div class="rp-packages rp-packages--3">';
+		foreach ( $cards as $paket => $card ) {
 			$is_leads = RP_Packages::LEADS === $paket;
-			$html    .= '<section class="rp-package' . ( $is_leads ? ' rp-package--featured' : '' ) . '">'
+			$is_free  = RP_Packages::NONE === $paket;
+			$url      = $card['url'] ?? add_query_arg( 'paket', $paket ) . '#bestall';
+			$button   = $card['button'] ?? 'Välj ' . RP_Packages::short_labels()[ $paket ];
+			$html    .= '<section class="rp-package' . ( $is_leads ? ' rp-package--featured' : '' ) . ( $is_free ? ' rp-package--free' : '' ) . '">'
 				. ( $is_leads ? '<span class="rp-package__flag">Mest värde</span>' : '' )
 				. '<h3 class="rp-package__title">' . esc_html( RP_Packages::labels()[ $paket ] ) . '</h3>'
-				. '<p class="rp-package__price"><span>' . esc_html( (string) $s[ $is_leads ? 'pris_paket2' : 'pris_paket1' ] ) . '</span> kr/mån <small>exkl. moms</small></p>'
-				. '<p class="rp-package__desc">' . esc_html( (string) $s[ $is_leads ? 'beskrivning_paket2' : 'beskrivning_paket1' ] ) . '</p><ul class="rp-package__features">';
-			foreach ( $list as $f ) {
+				. '<p class="rp-package__price"><span>' . esc_html( $card['price'] ) . '</span> kr/mån <small>' . ( $is_free ? 'för alltid' : 'exkl. moms' ) . '</small></p>'
+				. '<p class="rp-package__desc">' . esc_html( $card['desc'] ) . '</p><ul class="rp-package__features">';
+			foreach ( $card['features'] as $f ) {
 				$html .= '<li>' . esc_html( $f ) . '</li>';
 			}
-			$html .= '</ul><a class="rp-button ' . ( $is_leads ? 'rp-button--primary' : 'rp-button--outline' ) . ' rp-button--block" href="' . esc_url( add_query_arg( 'paket', $paket ) . '#bestall' ) . '">Välj ' . esc_html( RP_Packages::short_labels()[ $paket ] ) . '</a></section>';
+			$html .= '</ul><a class="rp-button ' . ( $is_leads ? 'rp-button--primary' : 'rp-button--outline' ) . ' rp-button--block" href="' . esc_url( $url ) . '">' . esc_html( $button ) . '</a></section>';
 		}
 		return $html . '</div>';
 	}

@@ -1,8 +1,8 @@
 <?php
 /**
  * Company presentation. Layout depends on the package:
- * - Inget paket: basic facts, jobs, reviews, similar companies, "claim this page" box.
- * - Paket 1/2:   + cover image, long description, gallery, video, team, customer cases,
+ * - Paket 1 (gratis): basic facts, jobs, reviews, similar companies, "claim this page" box.
+ * - Paket 2/3:   + cover image, long description, gallery, video, team, customer cases,
  *                  replies to reviews, contact form, no competitors on the page.
  *
  * @package Rekryteringsportalen

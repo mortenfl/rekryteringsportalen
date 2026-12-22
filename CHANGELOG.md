@@ -2,6 +2,11 @@
 
 ## Rekryteringsportalen Core
 
+### 1.6.0
+- **Tre paket på sidan För företag.** Ett gratispaket visas först, sedan de två betalpaketen. Paketen heter nu *Paket 1 – Gratis*, *Paket 2 – Utökad presentation* och *Paket 3 – Leads*, överallt på sajten, i admin och i mejl. Gratiskortet länkar till formuläret Lägg till företag.
+- De interna koderna (`inget`, `paket1`, `paket2`) är oförändrade, så befintliga företag, beställningar, importfiler, WP-CLI och REST fungerar som förut.
+- Standardtexten för Paket 3 säger nu "Allt i paket 2".
+
 ### 1.5.1
 - Den korta beskrivningen ("Om företaget") rymmer nu 450 tecken i stället för 300 (50 % mer). Gäller redigeringsvyn, formuläret Lägg till företag och importen. Textfälten är också högre.
 
@@ -61,6 +66,9 @@
 - Första versionen: import från `.xlsx`, `.xlsm` och `.xls`.
 
 ## Tema Rekryteringsportalen
+
+### 1.4.0
+- Sidan För företag visar tre paketkort (Gratis, Paket 2, Paket 3) och jämförelsetabellen har kolumnerna Paket 1–3.
 
 ### 1.3.2
 - Publiceringsdatum visas inte längre på blogginlägg, varken i blogglistan eller på inläggssidan.

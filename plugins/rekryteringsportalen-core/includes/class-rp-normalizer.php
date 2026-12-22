@@ -99,7 +99,7 @@ final class RP_Normalizer {
 	}
 
 	/**
-	 * Package value from free text ("Paket 1", "1", "utökad" ...). Unknown values give 'inget'.
+	 * Package value from free text (internal codes "paket1"/"paket2", "utökad", "leads" ...). Unknown values give 'inget'.
 	 *
 	 * @param string $value Raw value.
 	 */

@@ -99,7 +99,7 @@ final class RP_Admin_Reviews {
 		}
 		echo '</select></td></tr>';
 		echo '<tr><th><label for="rp-svar">Svar från företaget</label></th><td><textarea id="rp-svar" name="rp_foretagssvar" rows="4" class="large-text">' . esc_textarea( $reply ) . '</textarea>';
-		echo '<p class="description">' . ( RP_Packages::has_extended( $company ) ? 'Visas publikt under omdömet.' : 'Visas bara publikt om företaget har Paket 1 eller 2.' ) . ' Klistra in svaret som företaget skickat till er.</p></td></tr>';
+		echo '<p class="description">' . ( RP_Packages::has_extended( $company ) ? 'Visas publikt under omdömet.' : 'Visas bara publikt om företaget har Paket 2 eller 3.' ) . ' Klistra in svaret som företaget skickat till er.</p></td></tr>';
 		if ( $reports ) {
 			echo '<tr><th>Rapporter</th><td><ul>';
 			foreach ( $reports as $r ) {

@@ -71,11 +71,11 @@ Varje företag har ett av tre paket:
 
 | Paket | Vad som visas |
 |---|---|
-| **Inget** (standard) | Grunduppgifter, kort beskrivning, tjänster, jobb, omdömen, "Liknande företag" och en ruta "Är detta ditt företag?" |
-| **Paket 1 – Utökad presentation** | Allt ovan plus lång beskrivning (blockredigeraren), omslagsbild, galleri, video, team, kundcase, företagets svar på omdömen och kontaktformulär. Inga konkurrenter visas på sidan och företaget märks *Utvald partner · Annons* |
-| **Paket 2 – Leads** | Allt i Paket 1 plus förfrågningar från företag som ska rekrytera |
+| **Paket 1 – Gratis** (standard, kod `inget`) | Grunduppgifter, kort beskrivning, tjänster, jobb, omdömen, "Liknande företag" och en ruta "Är detta ditt företag?" |
+| **Paket 2 – Utökad presentation** (kod `paket1`) | Allt ovan plus lång beskrivning (blockredigeraren), omslagsbild, galleri, video, team, kundcase, företagets svar på omdömen och kontaktformulär. Inga konkurrenter visas på sidan och företaget märks *Utvald partner · Annons* |
+| **Paket 3 – Leads** (kod `paket2`) | Allt i Paket 2 plus förfrågningar från företag som ska rekrytera |
 
-> Paket 2 innehåller allt i Paket 1. Om paketen ska vara helt separata, lägg till `add_filter( 'rp_package_includes_extended', '__return_false' );`.
+> Paket 3 innehåller allt i Paket 2. Koderna `inget`, `paket1` och `paket2` används i import, WP-CLI och REST och har inte ändrats när paketen numrerades om. Skriv helst `utökad` eller `leads` i importfiler. Om paketen ska vara helt separata, lägg till `add_filter( 'rp_package_includes_extended', '__return_false' );`.
 
 Det finns flera sätt att byta paket:
 
@@ -87,7 +87,7 @@ Det finns flera sätt att byta paket:
 - **REST:** `POST /wp-json/rp/v1/foretag/123/paket` med `{"paket":"paket1","till":"2027-01-31"}`
 - **Vid import:** använd kolumnerna `paket` och `paket_giltigt_till`.
 
-Om du anger *Giltigt till* återgår paketet automatiskt till *Inget* efter det datumet. Admin får ett mejl 7 dagar innan ett paket går ut.
+Om du anger *Giltigt till* återgår företaget automatiskt till Paket 1 – Gratis efter det datumet. Admin får ett mejl 7 dagar innan ett paket går ut.
 
 Företagslistan i admin visar paketet som en färgad badge och kan filtreras på paket och källa. Den kan också sorteras på betyg, antal omdömen och antal jobb.
 
