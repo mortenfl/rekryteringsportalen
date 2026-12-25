@@ -67,6 +67,9 @@
 
 ## Tema Rekryteringsportalen
 
+### 1.4.2
+- Länk till sidan Personlighetstest i sidfoten (kolumnen Utforska). Länken visas när sidan med adressen `/personlighetstest/` är publicerad.
+
 ### 1.4.1
 - Raden med antal företag, omdömen och jobb under sökfältet på startsidan är borttagen.
 

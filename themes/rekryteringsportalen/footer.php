@@ -25,6 +25,10 @@ $rp_url = static function ( string $slug ): string {
 				<li><a href="<?php echo esc_url( $rp_url( 'topplistor' ) ); ?>">Topp 10</a></li>
 				<li><a href="<?php echo esc_url( home_url( '/jobb/' ) ); ?>">Lediga jobb</a></li>
 				<li><a href="<?php echo esc_url( home_url( '/jobbportaler/' ) ); ?>">Jobbportaler</a></li>
+				<?php $rp_ptest = get_page_by_path( 'personlighetstest' ); ?>
+				<?php if ( $rp_ptest && 'publish' === $rp_ptest->post_status ) : ?>
+					<li><a href="<?php echo esc_url( (string) get_permalink( $rp_ptest ) ); ?>">Personlighetstest</a></li>
+				<?php endif; ?>
 			</ul>
 		</nav>
 		<nav aria-label="<?php esc_attr_e( 'För företag', 'rekryteringsportalen' ); ?>">
